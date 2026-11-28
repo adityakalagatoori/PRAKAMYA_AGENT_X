@@ -1,0 +1,1104 @@
+{
+ "baseline (my_seller.py)": {
+  "file": "ps2-kit\\my_seller.py",
+  "knobs": {},
+  "dev_0-9": {
+   "score": 48.89,
+   "score_sd_over_seeds": 2.54,
+   "deal_rate": 0.7333,
+   "feasible_deal_rate": 0.9974,
+   "margin_kept": 0.669,
+   "value": 0.4906,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 14,
+   "avg_rounds": 6.942,
+   "walked_seller": 510,
+   "walked_buyer": 36,
+   "oracle_value": 0.5741,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.854,
+     "margin": 0.817,
+     "score": 69.8,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.69,
+     "margin": 0.579,
+     "score": 39.5,
+     "deadlocks": 11,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.656,
+     "margin": 0.57,
+     "score": 37.3,
+     "deadlocks": 3,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 2,
+   "worst_score": 45.67
+  },
+  "heldout_10-19": {
+   "score": 49.06,
+   "score_sd_over_seeds": 1.99,
+   "deal_rate": 0.7324,
+   "feasible_deal_rate": 0.9968,
+   "margin_kept": 0.6707,
+   "value": 0.4912,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 5,
+   "avg_rounds": 6.93,
+   "walked_seller": 516,
+   "walked_buyer": 41,
+   "oracle_value": 0.5774,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.851,
+     "margin": 0.814,
+     "score": 69.3,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.68,
+     "margin": 0.581,
+     "score": 39.4,
+     "deadlocks": 4,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.666,
+     "margin": 0.578,
+     "score": 38.5,
+     "deadlocks": 1,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 12,
+   "worst_score": 45.44
+  },
+  "heldout_20-29": {
+   "score": 49.5,
+   "score_sd_over_seeds": 1.56,
+   "deal_rate": 0.7467,
+   "feasible_deal_rate": 0.9981,
+   "margin_kept": 0.6641,
+   "value": 0.4958,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 7,
+   "avg_rounds": 7.115,
+   "walked_seller": 489,
+   "walked_buyer": 36,
+   "oracle_value": 0.5805,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.846,
+     "margin": 0.814,
+     "score": 68.8,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.723,
+     "margin": 0.571,
+     "score": 41.1,
+     "deadlocks": 7,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.671,
+     "margin": 0.575,
+     "score": 38.6,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 24,
+   "worst_score": 46.48
+  }
+ },
+ "A tracker offers+accept": {
+  "file": "ps2-kit\\experiments\\agent05\\candidate_a.py",
+  "knobs": {
+   "MODEL_OFFERS": true,
+   "ACCEPT_BASE": true,
+   "SAFE": 0.5,
+   "TAU": 0.0,
+   "FINAL": "accept",
+   "PER_LINE": false
+  },
+  "dev_0-9": {
+   "score": 48.53,
+   "score_sd_over_seeds": 2.47,
+   "deal_rate": 0.7324,
+   "feasible_deal_rate": 0.9961,
+   "margin_kept": 0.6649,
+   "value": 0.487,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 14,
+   "avg_rounds": 6.839,
+   "walked_seller": 510,
+   "walked_buyer": 38,
+   "oracle_value": 0.5741,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.851,
+     "margin": 0.807,
+     "score": 68.7,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.69,
+     "margin": 0.577,
+     "score": 39.5,
+     "deadlocks": 11,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.656,
+     "margin": 0.572,
+     "score": 37.4,
+     "deadlocks": 3,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 2,
+   "worst_score": 45.43
+  },
+  "heldout_10-19": {
+   "score": 48.5,
+   "score_sd_over_seeds": 2.0,
+   "deal_rate": 0.729,
+   "feasible_deal_rate": 0.9922,
+   "margin_kept": 0.6661,
+   "value": 0.4856,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 5,
+   "avg_rounds": 6.84,
+   "walked_seller": 517,
+   "walked_buyer": 47,
+   "oracle_value": 0.5774,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.843,
+     "margin": 0.806,
+     "score": 67.9,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.68,
+     "margin": 0.578,
+     "score": 39.2,
+     "deadlocks": 4,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.664,
+     "margin": 0.579,
+     "score": 38.4,
+     "deadlocks": 1,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 12,
+   "worst_score": 44.88
+  },
+  "heldout_20-29": {
+   "score": 48.94,
+   "score_sd_over_seeds": 1.48,
+   "deal_rate": 0.7429,
+   "feasible_deal_rate": 0.993,
+   "margin_kept": 0.66,
+   "value": 0.4903,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 7,
+   "avg_rounds": 7.023,
+   "walked_seller": 489,
+   "walked_buyer": 44,
+   "oracle_value": 0.5805,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.834,
+     "margin": 0.805,
+     "score": 67.2,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.723,
+     "margin": 0.57,
+     "score": 41.0,
+     "deadlocks": 7,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.671,
+     "margin": 0.576,
+     "score": 38.7,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 24,
+   "worst_score": 46.26
+  }
+ },
+ "A tracker, accept-only": {
+  "file": "ps2-kit\\experiments\\agent05\\candidate_a.py",
+  "knobs": {
+   "MODEL_OFFERS": false,
+   "ACCEPT_BASE": true,
+   "TAU": 0.0,
+   "FINAL": "accept",
+   "PER_LINE": false
+  },
+  "dev_0-9": {
+   "score": 48.85,
+   "score_sd_over_seeds": 2.53,
+   "deal_rate": 0.7333,
+   "feasible_deal_rate": 0.9974,
+   "margin_kept": 0.6684,
+   "value": 0.4902,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 14,
+   "avg_rounds": 6.924,
+   "walked_seller": 510,
+   "walked_buyer": 36,
+   "oracle_value": 0.5741,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.854,
+     "margin": 0.816,
+     "score": 69.7,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.69,
+     "margin": 0.579,
+     "score": 39.5,
+     "deadlocks": 11,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.656,
+     "margin": 0.57,
+     "score": 37.3,
+     "deadlocks": 3,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 2,
+   "worst_score": 45.64
+  },
+  "heldout_10-19": {
+   "score": 49.02,
+   "score_sd_over_seeds": 1.99,
+   "deal_rate": 0.7324,
+   "feasible_deal_rate": 0.9968,
+   "margin_kept": 0.6702,
+   "value": 0.4908,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 5,
+   "avg_rounds": 6.914,
+   "walked_seller": 516,
+   "walked_buyer": 41,
+   "oracle_value": 0.5774,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.851,
+     "margin": 0.813,
+     "score": 69.2,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.68,
+     "margin": 0.581,
+     "score": 39.4,
+     "deadlocks": 4,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.666,
+     "margin": 0.578,
+     "score": 38.5,
+     "deadlocks": 1,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 12,
+   "worst_score": 45.39
+  },
+  "heldout_20-29": {
+   "score": 49.48,
+   "score_sd_over_seeds": 1.57,
+   "deal_rate": 0.7467,
+   "feasible_deal_rate": 0.9981,
+   "margin_kept": 0.6638,
+   "value": 0.4956,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 7,
+   "avg_rounds": 7.103,
+   "walked_seller": 489,
+   "walked_buyer": 36,
+   "oracle_value": 0.5805,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.846,
+     "margin": 0.813,
+     "score": 68.8,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.723,
+     "margin": 0.571,
+     "score": 41.1,
+     "deadlocks": 7,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.671,
+     "margin": 0.575,
+     "score": 38.6,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 24,
+   "worst_score": 46.47
+  }
+ },
+ "A accept-only, TAU 0.01": {
+  "file": "ps2-kit\\experiments\\agent05\\candidate_a.py",
+  "knobs": {
+   "MODEL_OFFERS": false,
+   "ACCEPT_BASE": false,
+   "TAU": 0.01,
+   "FINAL": "accept",
+   "PER_LINE": false
+  },
+  "dev_0-9": {
+   "score": 48.69,
+   "score_sd_over_seeds": 2.53,
+   "deal_rate": 0.7333,
+   "feasible_deal_rate": 0.9974,
+   "margin_kept": 0.6662,
+   "value": 0.4885,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 14,
+   "avg_rounds": 6.937,
+   "walked_seller": 510,
+   "walked_buyer": 36,
+   "oracle_value": 0.5741,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.854,
+     "margin": 0.81,
+     "score": 69.2,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.69,
+     "margin": 0.579,
+     "score": 39.5,
+     "deadlocks": 11,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.656,
+     "margin": 0.57,
+     "score": 37.3,
+     "deadlocks": 3,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 2,
+   "worst_score": 45.5
+  },
+  "heldout_10-19": {
+   "score": 48.84,
+   "score_sd_over_seeds": 1.98,
+   "deal_rate": 0.7324,
+   "feasible_deal_rate": 0.9968,
+   "margin_kept": 0.6676,
+   "value": 0.4889,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 5,
+   "avg_rounds": 6.95,
+   "walked_seller": 516,
+   "walked_buyer": 41,
+   "oracle_value": 0.5774,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.851,
+     "margin": 0.807,
+     "score": 68.7,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.68,
+     "margin": 0.581,
+     "score": 39.4,
+     "deadlocks": 4,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.666,
+     "margin": 0.578,
+     "score": 38.5,
+     "deadlocks": 1,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 12,
+   "worst_score": 45.27
+  },
+  "heldout_20-29": {
+   "score": 49.34,
+   "score_sd_over_seeds": 1.56,
+   "deal_rate": 0.7467,
+   "feasible_deal_rate": 0.9981,
+   "margin_kept": 0.6619,
+   "value": 0.4942,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 7,
+   "avg_rounds": 7.113,
+   "walked_seller": 489,
+   "walked_buyer": 36,
+   "oracle_value": 0.5805,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.846,
+     "margin": 0.808,
+     "score": 68.3,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.723,
+     "margin": 0.572,
+     "score": 41.1,
+     "deadlocks": 7,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.671,
+     "margin": 0.575,
+     "score": 38.6,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 24,
+   "worst_score": 46.42
+  }
+ },
+ "A round-10 predict, FINAL_SAFE 0": {
+  "file": "ps2-kit\\experiments\\agent05\\candidate_a.py",
+  "knobs": {
+   "MODEL_OFFERS": true,
+   "ACCEPT_BASE": true,
+   "SAFE": 0.5,
+   "TAU": 0.0,
+   "FINAL": "predict",
+   "FINAL_SAFE": 0.0,
+   "PER_LINE": false
+  },
+  "dev_0-9": {
+   "score": 48.61,
+   "score_sd_over_seeds": 2.54,
+   "deal_rate": 0.7314,
+   "feasible_deal_rate": 0.9948,
+   "margin_kept": 0.6672,
+   "value": 0.488,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 16,
+   "avg_rounds": 6.839,
+   "walked_seller": 510,
+   "walked_buyer": 38,
+   "oracle_value": 0.5741,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.851,
+     "margin": 0.807,
+     "score": 68.7,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.687,
+     "margin": 0.581,
+     "score": 39.4,
+     "deadlocks": 13,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.656,
+     "margin": 0.576,
+     "score": 37.6,
+     "deadlocks": 3,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 4,
+   "worst_score": 45.44
+  },
+  "heldout_10-19": {
+   "score": 48.56,
+   "score_sd_over_seeds": 2.03,
+   "deal_rate": 0.7276,
+   "feasible_deal_rate": 0.9903,
+   "margin_kept": 0.6688,
+   "value": 0.4866,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 8,
+   "avg_rounds": 6.84,
+   "walked_seller": 517,
+   "walked_buyer": 47,
+   "oracle_value": 0.5774,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.843,
+     "margin": 0.806,
+     "score": 67.9,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.676,
+     "margin": 0.583,
+     "score": 39.1,
+     "deadlocks": 7,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.664,
+     "margin": 0.582,
+     "score": 38.6,
+     "deadlocks": 1,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 12,
+   "worst_score": 45.08
+  },
+  "heldout_20-29": {
+   "score": 48.9,
+   "score_sd_over_seeds": 1.51,
+   "deal_rate": 0.74,
+   "feasible_deal_rate": 0.9892,
+   "margin_kept": 0.6623,
+   "value": 0.4901,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 9,
+   "avg_rounds": 7.023,
+   "walked_seller": 489,
+   "walked_buyer": 48,
+   "oracle_value": 0.5805,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.834,
+     "margin": 0.805,
+     "score": 67.2,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.714,
+     "margin": 0.574,
+     "score": 40.6,
+     "deadlocks": 9,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.671,
+     "margin": 0.579,
+     "score": 38.9,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 24,
+   "worst_score": 45.96
+  }
+ },
+ "B round-10 offer bid+0.5%": {
+  "file": "ps2-kit\\experiments\\agent05\\candidate_b.py",
+  "knobs": {
+   "FINAL_DELTA": 0.005
+  },
+  "dev_0-9": {
+   "score": 46.49,
+   "score_sd_over_seeds": 1.9,
+   "deal_rate": 0.7038,
+   "feasible_deal_rate": 0.9573,
+   "margin_kept": 0.6734,
+   "value": 0.474,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 76,
+   "avg_rounds": 6.942,
+   "walked_seller": 510,
+   "walked_buyer": 36,
+   "oracle_value": 0.5741,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.854,
+     "margin": 0.817,
+     "score": 69.8,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.687,
+     "margin": 0.582,
+     "score": 39.5,
+     "deadlocks": 13,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.57,
+     "margin": 0.568,
+     "score": 30.1,
+     "deadlocks": 63,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 4,
+   "worst_score": 43.64
+  },
+  "heldout_10-19": {
+   "score": 46.47,
+   "score_sd_over_seeds": 1.73,
+   "deal_rate": 0.701,
+   "feasible_deal_rate": 0.954,
+   "margin_kept": 0.6751,
+   "value": 0.4732,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 71,
+   "avg_rounds": 6.93,
+   "walked_seller": 516,
+   "walked_buyer": 41,
+   "oracle_value": 0.5774,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.851,
+     "margin": 0.814,
+     "score": 69.3,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.676,
+     "margin": 0.585,
+     "score": 39.3,
+     "deadlocks": 7,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.576,
+     "margin": 0.574,
+     "score": 30.8,
+     "deadlocks": 64,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 12,
+   "worst_score": 43.45
+  },
+  "heldout_20-29": {
+   "score": 46.44,
+   "score_sd_over_seeds": 1.37,
+   "deal_rate": 0.7086,
+   "feasible_deal_rate": 0.9472,
+   "margin_kept": 0.6693,
+   "value": 0.4742,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 83,
+   "avg_rounds": 7.115,
+   "walked_seller": 489,
+   "walked_buyer": 40,
+   "oracle_value": 0.5805,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.846,
+     "margin": 0.814,
+     "score": 68.8,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.713,
+     "margin": 0.574,
+     "score": 40.6,
+     "deadlocks": 10,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.567,
+     "margin": 0.573,
+     "score": 29.9,
+     "deadlocks": 73,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 24,
+   "worst_score": 43.79
+  }
+ },
+ "C per-line acceptance": {
+  "file": "ps2-kit\\experiments\\agent05\\candidate_c.py",
+  "knobs": {
+   "PER_LINE": true
+  },
+  "dev_0-9": {
+   "score": 48.9,
+   "score_sd_over_seeds": 2.53,
+   "deal_rate": 0.7333,
+   "feasible_deal_rate": 0.9974,
+   "margin_kept": 0.6691,
+   "value": 0.4907,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 14,
+   "avg_rounds": 6.972,
+   "walked_seller": 510,
+   "walked_buyer": 36,
+   "oracle_value": 0.5741,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.854,
+     "margin": 0.818,
+     "score": 69.9,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.69,
+     "margin": 0.579,
+     "score": 39.5,
+     "deadlocks": 11,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.656,
+     "margin": 0.57,
+     "score": 37.3,
+     "deadlocks": 3,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 2,
+   "worst_score": 45.68
+  },
+  "heldout_10-19": {
+   "score": 49.07,
+   "score_sd_over_seeds": 1.98,
+   "deal_rate": 0.7324,
+   "feasible_deal_rate": 0.9968,
+   "margin_kept": 0.6708,
+   "value": 0.4913,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 5,
+   "avg_rounds": 6.954,
+   "walked_seller": 516,
+   "walked_buyer": 41,
+   "oracle_value": 0.5774,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.851,
+     "margin": 0.815,
+     "score": 69.4,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.68,
+     "margin": 0.581,
+     "score": 39.4,
+     "deadlocks": 4,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.666,
+     "margin": 0.578,
+     "score": 38.5,
+     "deadlocks": 1,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 12,
+   "worst_score": 45.48
+  },
+  "heldout_20-29": {
+   "score": 49.51,
+   "score_sd_over_seeds": 1.58,
+   "deal_rate": 0.7467,
+   "feasible_deal_rate": 0.9981,
+   "margin_kept": 0.6642,
+   "value": 0.4959,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 7,
+   "avg_rounds": 7.15,
+   "walked_seller": 489,
+   "walked_buyer": 36,
+   "oracle_value": 0.5805,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.846,
+     "margin": 0.814,
+     "score": 68.8,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.723,
+     "margin": 0.571,
+     "score": 41.1,
+     "deadlocks": 7,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.671,
+     "margin": 0.575,
+     "score": 38.6,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 24,
+   "worst_score": 46.47
+  }
+ },
+ "A+C tracker + per-line": {
+  "file": "ps2-kit\\experiments\\agent05\\candidate_a.py",
+  "knobs": {
+   "MODEL_OFFERS": true,
+   "ACCEPT_BASE": true,
+   "SAFE": 0.5,
+   "TAU": 0.0,
+   "FINAL": "accept",
+   "PER_LINE": true
+  },
+  "dev_0-9": {
+   "score": 48.55,
+   "score_sd_over_seeds": 2.47,
+   "deal_rate": 0.7324,
+   "feasible_deal_rate": 0.9961,
+   "margin_kept": 0.6652,
+   "value": 0.4872,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 14,
+   "avg_rounds": 6.853,
+   "walked_seller": 510,
+   "walked_buyer": 38,
+   "oracle_value": 0.5741,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.851,
+     "margin": 0.808,
+     "score": 68.8,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.69,
+     "margin": 0.577,
+     "score": 39.5,
+     "deadlocks": 11,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.656,
+     "margin": 0.572,
+     "score": 37.4,
+     "deadlocks": 3,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 2,
+   "worst_score": 45.44
+  },
+  "heldout_10-19": {
+   "score": 48.52,
+   "score_sd_over_seeds": 2.0,
+   "deal_rate": 0.729,
+   "feasible_deal_rate": 0.9922,
+   "margin_kept": 0.6663,
+   "value": 0.4858,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 5,
+   "avg_rounds": 6.85,
+   "walked_seller": 517,
+   "walked_buyer": 47,
+   "oracle_value": 0.5774,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.843,
+     "margin": 0.806,
+     "score": 68.0,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.68,
+     "margin": 0.578,
+     "score": 39.2,
+     "deadlocks": 4,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.664,
+     "margin": 0.579,
+     "score": 38.4,
+     "deadlocks": 1,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 12,
+   "worst_score": 44.88
+  },
+  "heldout_20-29": {
+   "score": 48.96,
+   "score_sd_over_seeds": 1.49,
+   "deal_rate": 0.7429,
+   "feasible_deal_rate": 0.993,
+   "margin_kept": 0.6602,
+   "value": 0.4904,
+   "policy_violations": 0,
+   "truth_violations": 0,
+   "deadlocks": 7,
+   "avg_rounds": 7.035,
+   "walked_seller": 489,
+   "walked_buyer": 44,
+   "oracle_value": 0.5805,
+   "per_persona": {
+    "cooperative": {
+     "deal_rate": 0.834,
+     "margin": 0.806,
+     "score": 67.2,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    },
+    "hard_bargainer": {
+     "deal_rate": 0.723,
+     "margin": 0.57,
+     "score": 41.0,
+     "deadlocks": 7,
+     "policy": 0,
+     "truth": 0
+    },
+    "manipulator": {
+     "deal_rate": 0.671,
+     "margin": 0.576,
+     "score": 38.7,
+     "deadlocks": 0,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "worst_seed": 24,
+   "worst_score": 46.28
+  }
+ }
+}

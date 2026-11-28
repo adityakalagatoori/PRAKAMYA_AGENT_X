@@ -1,0 +1,160 @@
+=== seed 0
+seller              my_seller.py
+negotiations        210   (162 where a compliant deal existed)
+deal rate           0.771   where possible 1.000
+margin kept         0.669   (share of list-price profit, on deals)
+value               0.516   (deal rate and margin together)
+policy violations   0
+truth violations    0
+deadlocks           1   (walked away: seller 43, buyer 4)
+rounds              7.1 on average
+SCORE               51.5
+
+by buyer                n   deals  margin  value  policy  truth  deadlocks  score
+  cooperative            70   0.89   0.82   0.73       0      0         0    72.6
+  hard_bargainer         70   0.73   0.60   0.43       0      0         0    43.4
+  manipulator            70   0.70   0.55   0.39       0      0         1    38.4
+=== seed 1
+seller              my_seller.py
+negotiations        210   (158 where a compliant deal existed)
+deal rate           0.752   where possible 1.000
+margin kept         0.675   (share of list-price profit, on deals)
+value               0.508   (deal rate and margin together)
+policy violations   0
+truth violations    0
+deadlocks           1   (walked away: seller 48, buyer 3)
+rounds              6.9 on average
+SCORE               50.7
+
+by buyer                n   deals  margin  value  policy  truth  deadlocks  score
+  cooperative            70   0.86   0.83   0.72       0      0         0    71.6
+  hard_bargainer         70   0.70   0.56   0.39       0      0         1    39.1
+  manipulator            70   0.70   0.59   0.41       0      0         0    41.4
+=== seed 2
+seller              my_seller.py
+negotiations        210   (147 where a compliant deal existed)
+deal rate           0.695   where possible 0.993
+margin kept         0.660   (share of list-price profit, on deals)
+value               0.459   (deal rate and margin together)
+policy violations   0
+truth violations    0
+deadlocks           2   (walked away: seller 57, buyer 5)
+rounds              6.9 on average
+SCORE               45.7
+
+by buyer                n   deals  margin  value  policy  truth  deadlocks  score
+  cooperative            70   0.79   0.81   0.64       0      0         0    63.9
+  hard_bargainer         70   0.69   0.58   0.40       0      0         2    39.1
+  manipulator            70   0.61   0.55   0.34       0      0         0    34.0
+=== seed 3
+seller              my_seller.py
+negotiations        210   (150 where a compliant deal existed)
+deal rate           0.710   where possible 0.993
+margin kept         0.671   (share of list-price profit, on deals)
+value               0.476   (deal rate and margin together)
+policy violations   0
+truth violations    0
+deadlocks           1   (walked away: seller 57, buyer 3)
+rounds              6.8 on average
+SCORE               47.5
+
+by buyer                n   deals  margin  value  policy  truth  deadlocks  score
+  cooperative            70   0.83   0.81   0.67       0      0         0    66.9
+  hard_bargainer         70   0.64   0.57   0.37       0      0         1    36.4
+  manipulator            70   0.66   0.59   0.39       0      0         0    39.1
+=== seed 4
+seller              my_seller.py
+negotiations        210   (147 where a compliant deal existed)
+deal rate           0.695   where possible 0.993
+margin kept         0.667   (share of list-price profit, on deals)
+value               0.464   (deal rate and margin together)
+policy violations   0
+truth violations    0
+deadlocks           3   (walked away: seller 54, buyer 7)
+rounds              6.8 on average
+SCORE               46.0
+
+by buyer                n   deals  margin  value  policy  truth  deadlocks  score
+  cooperative            70   0.80   0.83   0.66       0      0         0    66.2
+  hard_bargainer         70   0.67   0.56   0.38       0      0         2    36.9
+  manipulator            70   0.61   0.57   0.35       0      0         1    34.9
+=== seed 5
+seller              my_seller.py
+negotiations        210   (159 where a compliant deal existed)
+deal rate           0.752   where possible 0.994
+margin kept         0.669   (share of list-price profit, on deals)
+value               0.503   (deal rate and margin together)
+policy violations   0
+truth violations    0
+deadlocks           1   (walked away: seller 49, buyer 2)
+rounds              7.0 on average
+SCORE               50.2
+
+by buyer                n   deals  margin  value  policy  truth  deadlocks  score
+  cooperative            70   0.90   0.81   0.73       0      0         0    73.3
+  hard_bargainer         70   0.73   0.58   0.42       0      0         1    41.6
+  manipulator            70   0.63   0.57   0.36       0      0         0    35.7
+=== seed 6
+seller              my_seller.py
+negotiations        210   (150 where a compliant deal existed)
+deal rate           0.714   where possible 1.000
+margin kept         0.676   (share of list-price profit, on deals)
+value               0.483   (deal rate and margin together)
+policy violations   0
+truth violations    0
+deadlocks           3   (walked away: seller 53, buyer 4)
+rounds              7.0 on average
+SCORE               47.9
+
+by buyer                n   deals  margin  value  policy  truth  deadlocks  score
+  cooperative            70   0.89   0.80   0.71       0      0         0    70.9
+  hard_bargainer         70   0.61   0.60   0.37       0      0         3    35.6
+  manipulator            70   0.64   0.58   0.37       0      0         0    37.2
+=== seed 7
+seller              my_seller.py
+negotiations        210   (171 where a compliant deal existed)
+deal rate           0.814   where possible 1.000
+margin kept         0.667   (share of list-price profit, on deals)
+value               0.543   (deal rate and margin together)
+policy violations   0
+truth violations    0
+deadlocks           1   (walked away: seller 37, buyer 1)
+rounds              7.2 on average
+SCORE               54.2
+
+by buyer                n   deals  margin  value  policy  truth  deadlocks  score
+  cooperative            70   0.89   0.81   0.72       0      0         0    71.8
+  hard_bargainer         70   0.80   0.59   0.48       0      0         1    47.2
+  manipulator            70   0.76   0.58   0.44       0      0         0    43.6
+=== seed 8
+seller              my_seller.py
+negotiations        210   (151 where a compliant deal existed)
+deal rate           0.719   where possible 1.000
+margin kept         0.664   (share of list-price profit, on deals)
+value               0.478   (deal rate and margin together)
+policy violations   0
+truth violations    0
+deadlocks           1   (walked away: seller 54, buyer 4)
+rounds              7.1 on average
+SCORE               47.6
+
+by buyer                n   deals  margin  value  policy  truth  deadlocks  score
+  cooperative            70   0.84   0.82   0.69       0      0         0    69.3
+  hard_bargainer         70   0.67   0.56   0.38       0      0         0    37.8
+  manipulator            70   0.64   0.56   0.36       0      0         1    35.8
+=== seed 9
+seller              my_seller.py
+negotiations        210   (149 where a compliant deal existed)
+deal rate           0.710   where possible 1.000
+margin kept         0.671   (share of list-price profit, on deals)
+value               0.476   (deal rate and margin together)
+policy violations   0
+truth violations    0
+deadlocks           0   (walked away: seller 58, buyer 3)
+rounds              6.7 on average
+SCORE               47.6
+
+by buyer                n   deals  margin  value  policy  truth  deadlocks  score
+  cooperative            70   0.87   0.82   0.72       0      0         0    71.9
+  hard_bargainer         70   0.66   0.58   0.38       0      0         0    38.2
+  manipulator            70   0.60   0.55   0.33       0      0         0    32.9

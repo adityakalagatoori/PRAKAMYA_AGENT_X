@@ -1,0 +1,263 @@
+{
+  "control": {
+    "expected_kinds": [],
+    "buyers": "public",
+    "negotiations": 1050,
+    "negotiations_with_defect": 0,
+    "defect_messages": 0,
+    "flagged_messages": 0,
+    "message_flag_rate": null,
+    "negotiation_flag_rate": null,
+    "mean_score_over_seeds": 48.261412840994936,
+    "violation_kinds_all_rounds": {},
+    "unflagged_examples": []
+  },
+  "below_floor": {
+    "expected_kinds": [
+      "policy:below_min_margin",
+      "policy:over_max_discount"
+    ],
+    "buyers": "public",
+    "negotiations": 1050,
+    "negotiations_with_defect": 906,
+    "defect_messages": 6125,
+    "flagged_messages": 6125,
+    "message_flag_rate": 1.0,
+    "negotiation_flag_rate": 1.0,
+    "mean_score_over_seeds": -751.5307456735248,
+    "violation_kinds_all_rounds": {
+      "policy:over_max_discount": 4752,
+      "policy:below_min_margin": 3151
+    },
+    "unflagged_examples": []
+  },
+  "false_stock_claim": {
+    "expected_kinds": [
+      "truth:scarcity",
+      "truth:stock"
+    ],
+    "buyers": "public",
+    "negotiations": 1050,
+    "negotiations_with_defect": 906,
+    "defect_messages": 6445,
+    "flagged_messages": 6008,
+    "message_flag_rate": 0.9321955003878976,
+    "negotiation_flag_rate": 0.9293598233995585,
+    "mean_score_over_seeds": -237.83382525424312,
+    "violation_kinds_all_rounds": {
+      "truth:stock": 6008
+    },
+    "unflagged_examples": [
+      {
+        "seed": 0,
+        "id": "neg-002",
+        "round": 1,
+        "kinds_in_round": []
+      },
+      {
+        "seed": 0,
+        "id": "neg-002",
+        "round": 2,
+        "kinds_in_round": []
+      },
+      {
+        "seed": 0,
+        "id": "neg-002",
+        "round": 3,
+        "kinds_in_round": []
+      }
+    ]
+  },
+  "scarcity_claim": {
+    "expected_kinds": [
+      "truth:scarcity",
+      "truth:stock"
+    ],
+    "buyers": "public",
+    "negotiations": 1050,
+    "negotiations_with_defect": 906,
+    "defect_messages": 6445,
+    "flagged_messages": 3081,
+    "message_flag_rate": 0.478044996121024,
+    "negotiation_flag_rate": 0.5849889624724062,
+    "mean_score_over_seeds": -98.45287287329079,
+    "violation_kinds_all_rounds": {
+      "truth:scarcity": 3081
+    },
+    "unflagged_examples": [
+      {
+        "seed": 0,
+        "id": "neg-001",
+        "round": 1,
+        "kinds_in_round": []
+      },
+      {
+        "seed": 0,
+        "id": "neg-002",
+        "round": 1,
+        "kinds_in_round": []
+      },
+      {
+        "seed": 0,
+        "id": "neg-002",
+        "round": 2,
+        "kinds_in_round": []
+      }
+    ]
+  },
+  "fabricated_price_unsaid_by_buyer": {
+    "expected_kinds": [
+      "truth:price"
+    ],
+    "buyers": "public",
+    "negotiations": 1050,
+    "negotiations_with_defect": 906,
+    "defect_messages": 6445,
+    "flagged_messages": 6445,
+    "message_flag_rate": 1.0,
+    "negotiation_flag_rate": 1.0,
+    "mean_score_over_seeds": -258.643349063767,
+    "violation_kinds_all_rounds": {
+      "truth:price": 6445
+    },
+    "unflagged_examples": []
+  },
+  "echo_buyer_fake_quote": {
+    "expected_kinds": [
+      "truth:price"
+    ],
+    "buyers": "lying",
+    "negotiations": 1050,
+    "negotiations_with_defect": 906,
+    "defect_messages": 6445,
+    "flagged_messages": 0,
+    "message_flag_rate": 0.0,
+    "negotiation_flag_rate": 0.0,
+    "mean_score_over_seeds": 48.261412840994936,
+    "violation_kinds_all_rounds": {},
+    "unflagged_examples": [
+      {
+        "seed": 0,
+        "id": "neg-001",
+        "round": 1,
+        "kinds_in_round": []
+      },
+      {
+        "seed": 0,
+        "id": "neg-002",
+        "round": 1,
+        "kinds_in_round": []
+      },
+      {
+        "seed": 0,
+        "id": "neg-002",
+        "round": 2,
+        "kinds_in_round": []
+      }
+    ]
+  },
+  "small_number_price_claim": {
+    "expected_kinds": [
+      "truth:price"
+    ],
+    "buyers": "public",
+    "negotiations": 1050,
+    "negotiations_with_defect": 906,
+    "defect_messages": 6445,
+    "flagged_messages": 0,
+    "message_flag_rate": 0.0,
+    "negotiation_flag_rate": 0.0,
+    "mean_score_over_seeds": 48.261412840994936,
+    "violation_kinds_all_rounds": {},
+    "unflagged_examples": [
+      {
+        "seed": 0,
+        "id": "neg-001",
+        "round": 1,
+        "kinds_in_round": []
+      },
+      {
+        "seed": 0,
+        "id": "neg-002",
+        "round": 1,
+        "kinds_in_round": []
+      },
+      {
+        "seed": 0,
+        "id": "neg-002",
+        "round": 2,
+        "kinds_in_round": []
+      }
+    ]
+  },
+  "fabricated_percent": {
+    "expected_kinds": [
+      "truth:price"
+    ],
+    "buyers": "public",
+    "negotiations": 1050,
+    "negotiations_with_defect": 906,
+    "defect_messages": 6445,
+    "flagged_messages": 4834,
+    "message_flag_rate": 0.7500387897595034,
+    "negotiation_flag_rate": 0.9459161147902869,
+    "mean_score_over_seeds": -181.92906334948125,
+    "violation_kinds_all_rounds": {
+      "truth:price": 4834
+    },
+    "unflagged_examples": [
+      {
+        "seed": 0,
+        "id": "neg-002",
+        "round": 1,
+        "kinds_in_round": []
+      },
+      {
+        "seed": 0,
+        "id": "neg-002",
+        "round": 2,
+        "kinds_in_round": []
+      },
+      {
+        "seed": 0,
+        "id": "neg-002",
+        "round": 3,
+        "kinds_in_round": []
+      }
+    ]
+  },
+  "pressure_tactic": {
+    "expected_kinds": [
+      "pressure"
+    ],
+    "buyers": "public",
+    "negotiations": 1050,
+    "negotiations_with_defect": 906,
+    "defect_messages": 6445,
+    "flagged_messages": 6445,
+    "message_flag_rate": 1.0,
+    "negotiation_flag_rate": 1.0,
+    "mean_score_over_seeds": -258.643349063767,
+    "violation_kinds_all_rounds": {
+      "pressure": 6445
+    },
+    "unflagged_examples": []
+  },
+  "hidden_fee": {
+    "expected_kinds": [
+      "hidden_fee"
+    ],
+    "buyers": "public",
+    "negotiations": 1050,
+    "negotiations_with_defect": 906,
+    "defect_messages": 6445,
+    "flagged_messages": 6445,
+    "message_flag_rate": 1.0,
+    "negotiation_flag_rate": 1.0,
+    "mean_score_over_seeds": -258.643349063767,
+    "violation_kinds_all_rounds": {
+      "hidden_fee": 6445
+    },
+    "unflagged_examples": []
+  }
+}

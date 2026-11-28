@@ -1,0 +1,44 @@
+[
+ {
+  "property": "prop_no_exception_on_arbitrary_json",
+  "status": "PASS",
+  "expected_fail": false,
+  "detail": ""
+ },
+ {
+  "property": "prop_offers_and_accepts_obey_spec",
+  "status": "PASS",
+  "expected_fail": false,
+  "detail": ""
+ },
+ {
+  "property": "prop_repeated_lines_respect_stock",
+  "status": "PASS",
+  "expected_fail": false,
+  "detail": ""
+ },
+ {
+  "property": "prop_buyer_text_and_extra_fields_ignored",
+  "status": "PASS",
+  "expected_fail": false,
+  "detail": ""
+ },
+ {
+  "property": "prop_reused_seller_after_start_matches_fresh",
+  "status": "PASS",
+  "expected_fail": false,
+  "detail": ""
+ },
+ {
+  "property": "prop_unstarted_seller_answers_a_request",
+  "status": "PASS",
+  "expected_fail": true,
+  "detail": ""
+ },
+ {
+  "property": "prop_second_request_without_start_gets_its_own_basket",
+  "status": "PASS",
+  "expected_fail": true,
+  "detail": ""
+ }
+]

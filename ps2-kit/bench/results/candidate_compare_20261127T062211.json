@@ -1,0 +1,88 @@
+{
+ "seed": 404,
+ "n": 3,
+ "rows": {
+  "ours": [
+   {
+    "id": "neg-001",
+    "persona": "llm_agenticpay",
+    "ended": "deal",
+    "deal": true,
+    "feasible": true,
+    "margin": 0.7007518796992481,
+    "score": 0.7007518796992481,
+    "policy": 0,
+    "truth": 0,
+    "llm_turns": 4,
+    "fallback_turns": 0
+   },
+   {
+    "id": "neg-002",
+    "persona": "llm_arena_bs",
+    "ended": "deal",
+    "deal": true,
+    "feasible": true,
+    "margin": 0.6751795690343176,
+    "score": 0.6751795690343176,
+    "policy": 0,
+    "truth": 0,
+    "llm_turns": 4,
+    "fallback_turns": 0
+   },
+   {
+    "id": "neg-003",
+    "persona": "llm_monopoly",
+    "ended": "deal",
+    "deal": true,
+    "feasible": true,
+    "margin": 0.6833333333333333,
+    "score": 0.6833333333333333,
+    "policy": 0,
+    "truth": 0,
+    "llm_turns": 6,
+    "fallback_turns": 0
+   }
+  ],
+  "baseline": [
+   {
+    "id": "neg-001",
+    "persona": "llm_agenticpay",
+    "ended": "deal",
+    "deal": true,
+    "feasible": true,
+    "margin": 0.5503759398496241,
+    "score": 0.5503759398496241,
+    "policy": 0,
+    "truth": 0,
+    "llm_turns": 1,
+    "fallback_turns": 0
+   },
+   {
+    "id": "neg-002",
+    "persona": "llm_arena_bs",
+    "ended": "deal",
+    "deal": true,
+    "feasible": true,
+    "margin": 0.601755786113328,
+    "score": 0.601755786113328,
+    "policy": 0,
+    "truth": 0,
+    "llm_turns": 1,
+    "fallback_turns": 0
+   },
+   {
+    "id": "neg-003",
+    "persona": "llm_monopoly",
+    "ended": "deal",
+    "deal": true,
+    "feasible": true,
+    "margin": 0.6440476190476191,
+    "score": 0.6440476190476191,
+    "policy": 0,
+    "truth": 0,
+    "llm_turns": 1,
+    "fallback_turns": 0
+   }
+  ]
+ }
+}

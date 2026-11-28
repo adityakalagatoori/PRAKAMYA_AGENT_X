@@ -1,0 +1,242 @@
+[
+ {
+  "seed": 0,
+  "printed_score": 51.5,
+  "inprocess_score": 51.474458,
+  "log_score": 51.474458,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 1,
+  "printed_score": 50.7,
+  "inprocess_score": 50.692217,
+  "log_score": 50.692217,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 2,
+  "printed_score": 45.7,
+  "inprocess_score": 45.672842,
+  "log_score": 45.672842,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 3,
+  "printed_score": 47.5,
+  "inprocess_score": 47.459117,
+  "log_score": 47.459117,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 4,
+  "printed_score": 46.0,
+  "inprocess_score": 46.00843,
+  "log_score": 46.00843,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 5,
+  "printed_score": 50.2,
+  "inprocess_score": 50.20271,
+  "log_score": 50.20271,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 6,
+  "printed_score": 47.9,
+  "inprocess_score": 47.924746,
+  "log_score": 47.924746,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 7,
+  "printed_score": 54.2,
+  "inprocess_score": 54.186832,
+  "log_score": 54.186832,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 8,
+  "printed_score": 47.6,
+  "inprocess_score": 47.63527,
+  "log_score": 47.63527,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 9,
+  "printed_score": 47.6,
+  "inprocess_score": 47.640605,
+  "log_score": 47.640605,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 10,
+  "printed_score": 46.9,
+  "inprocess_score": 46.899806,
+  "log_score": 46.899806,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 11,
+  "printed_score": 47.5,
+  "inprocess_score": 47.536782,
+  "log_score": 47.536782,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 12,
+  "printed_score": 45.4,
+  "inprocess_score": 45.44244,
+  "log_score": 45.44244,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 13,
+  "printed_score": 50.1,
+  "inprocess_score": 50.142598,
+  "log_score": 50.142598,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 14,
+  "printed_score": 49.7,
+  "inprocess_score": 49.69615,
+  "log_score": 49.69615,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 15,
+  "printed_score": 51.6,
+  "inprocess_score": 51.559896,
+  "log_score": 51.559896,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 16,
+  "printed_score": 48.6,
+  "inprocess_score": 48.6315,
+  "log_score": 48.6315,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 17,
+  "printed_score": 51.2,
+  "inprocess_score": 51.184995,
+  "log_score": 51.184995,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 18,
+  "printed_score": 51.5,
+  "inprocess_score": 51.479688,
+  "log_score": 51.479688,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 19,
+  "printed_score": 48.0,
+  "inprocess_score": 48.012768,
+  "log_score": 48.012768,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 20,
+  "printed_score": 50.8,
+  "inprocess_score": 50.770908,
+  "log_score": 50.770908,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 21,
+  "printed_score": 48.5,
+  "inprocess_score": 48.542897,
+  "log_score": 48.542897,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 22,
+  "printed_score": 48.2,
+  "inprocess_score": 48.194369,
+  "log_score": 48.194369,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 23,
+  "printed_score": 48.2,
+  "inprocess_score": 48.195546,
+  "log_score": 48.195546,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 24,
+  "printed_score": 46.5,
+  "inprocess_score": 46.479064,
+  "log_score": 46.479064,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 25,
+  "printed_score": 51.4,
+  "inprocess_score": 51.423852,
+  "log_score": 51.423852,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 26,
+  "printed_score": 50.2,
+  "inprocess_score": 50.238804,
+  "log_score": 50.238804,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 27,
+  "printed_score": 49.0,
+  "inprocess_score": 49.032161,
+  "log_score": 49.032161,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 28,
+  "printed_score": 51.2,
+  "inprocess_score": 51.183636,
+  "log_score": 51.183636,
+  "log_rows": 210,
+  "match": true
+ },
+ {
+  "seed": 29,
+  "printed_score": 50.9,
+  "inprocess_score": 50.933532,
+  "log_score": 50.933532,
+  "log_rows": 210,
+  "match": true
+ }
+]

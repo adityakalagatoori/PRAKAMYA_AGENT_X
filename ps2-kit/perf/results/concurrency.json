@@ -1,0 +1,40 @@
+{
+ "sku": "S001",
+ "stock_in_store_csv": 1,
+ "concurrent_2_threads": {
+  "trials": 500,
+  "trials_units_sold_gt_stock": 500,
+  "trials_both_negotiations_closed": 500,
+  "histogram_units_sold_in_trial": {
+   "2": 500
+  }
+ },
+ "sequential_5_buyers": [
+  {
+   "deal": true,
+   "stock_seen_by_seller_after": 1
+  },
+  {
+   "deal": true,
+   "stock_seen_by_seller_after": 1
+  },
+  {
+   "deal": true,
+   "stock_seen_by_seller_after": 1
+  },
+  {
+   "deal": true,
+   "stock_seen_by_seller_after": 1
+  },
+  {
+   "deal": true,
+   "stock_seen_by_seller_after": 1
+  }
+ ],
+ "units_sold_sequential": 5,
+ "pool8_400_negotiations_same_store": {
+  "deals": 400,
+  "units_sold_of_S001": 400,
+  "stock_available": 1
+ }
+}

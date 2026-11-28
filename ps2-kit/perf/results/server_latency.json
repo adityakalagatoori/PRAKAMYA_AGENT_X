@@ -1,0 +1,24 @@
+{
+ "rss_MB_at_start": 48.203125,
+ "POST /api/scenarios/profitable_deal/run": {
+  "n": 100,
+  "mean_ms": 11.174564997199923,
+  "p50_ms": 4.972299910150468,
+  "p95_ms": 25.57399997022003,
+  "max_ms": 51.53880000580102,
+  "status_codes": [
+   200
+  ]
+ },
+ "POST /api/batch?persona=fair&n=20": {
+  "n": 30,
+  "mean_ms": 39.18582334105546,
+  "p50_ms": 33.74790004454553,
+  "p95_ms": 59.49280003551394,
+  "max_ms": 63.606200041249394,
+  "mean_response_bytes": 6507.966666666666
+ },
+ "rss_MB_after_load": 62.86328125,
+ "audit_count_in_memory_after_load": 745,
+ "server_stopped": true
+}

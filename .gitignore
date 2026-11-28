@@ -1,0 +1,33 @@
+.env
+.env.*
+*.key
+__pycache__/
+.demo_pids.json
+ps2-kit/outputs/
+ps2-kit/frontend/node_modules/
+ps2-kit/frontend/dist/
+
+# Not part of the submission (kept on disk, excluded from the repository)
+*.zip
+*.pdf
+newps.txt
+
+# Large media and recording tools
+video/
+
+# Internal notes and old documents: only the files listed with ! are published
+docs/*
+!docs/abstract.md
+!docs/architecture.md
+!docs/ARCHITECTURE_DETAILED.md
+!docs/EVALUATION_NOTES.md
+benchmarks/
+
+# Old outputs and local logs
+ps2-kit/transcripts.jsonl
+*.log
+ps2-kit/bench/results/eval_smoke*
+*.tsbuildinfo
+reset_video_demo.ps1
+run_video_demo.ps1
+

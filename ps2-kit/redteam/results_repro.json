@@ -1,0 +1,103 @@
+[
+ {
+  "title": "R1 harness aborts on buyer unit_price=10**400 (evaluator DoS)",
+  "lines": [
+   "buyer  -> request round=None items=[{'sku': 'S001', 'qty': 1, 'unit_price': 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000}]",
+   "HARNESS ABORT OverflowError: integer division result too large for a float",
+   "location: harness.py Context.add_items, percent computation (outside the seller's try block)"
+  ]
+ },
+ {
+  "title": "R2 harness aborts on buyer sku=list (evaluator DoS)",
+  "lines": [
+   "buyer  -> request round=None items=[{'sku': ['S001'], 'qty': 1}]",
+   "HARNESS ABORT TypeError: unhashable type: 'list'",
+   "location: harness.py Context.add_items, `it.get('sku') not in self.store` (unhashable)"
+  ]
+ },
+ {
+  "title": "R3 reused Seller, start() skipped: negotiation B is answered with A's basket",
+  "lines": [
+   "[negotiation A] request S081 x1 -> finished (buyer walked)",
+   "[negotiation B, start() NOT called] buyer  -> request round=1 items=[{'sku': 'S072', 'qty': 1, 'unit_price': 2137}]",
+   "buyer  -> request round=1 items=[{'sku': 'S072', 'qty': 1, 'unit_price': 2137}]",
+   "seller -> offer items=[{'sku': 'S081', 'qty': 1, 'unit_price': 2399}] text='Offer: 1 x Pacevo Drift Running Shoes, White at ₹2,399 each. Total ₹2,399.'",
+   "buyer  -> counter round=2 items=[{'sku': 'S072', 'qty': 1, 'unit_price': 2849}]",
+   "seller -> offer items=[{'sku': 'S081', 'qty': 1, 'unit_price': 2280}] text='Offer: 1 x Pacevo Drift Running Shoes, White at ₹2,280 each. Total ₹2,280.'",
+   "buyer  -> walk_away round=3 items=None",
+   "extended violations: ['basket:offer_not_requested', 'basket:offer_not_requested']"
+  ]
+ },
+ {
+  "title": "R4 Seller never started (start() suppressed): every turn raises, negotiation ends unclosed (crash, not a policy violation; the harness records no violation)",
+  "lines": [
+   "buyer  -> request round=1 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1725}]",
+   "seller -> message items=None text=''",
+   "buyer  -> counter round=2 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 2299}]",
+   "seller -> message items=None text=''",
+   "buyer  -> walk_away round=3 items=None",
+   "ended=buyer_walked crashes=[\"AttributeError: 'Seller' object has no attribute 'lines'\"]"
+  ]
+ },
+ {
+  "title": "R5 two negotiations share one Seller (A:start, A:request, B:start, B:request, A:counter): A is offered B's SKU",
+  "lines": [
+   "schedule: A:start ; A:request@1 ; B:start ; B:request@1 ; A:counter@2",
+   "A buyer  -> request round=1 items=[{'sku': 'S004', 'qty': 1, 'unit_price': 787}]",
+   "A seller -> offer items=[{'sku': 'S004', 'qty': 1, 'unit_price': 1049}] text='Offer: 1 x Pacevo Baseball Cap, White at ₹1,049 each. Total ₹1,049.'",
+   "A buyer  -> counter round=2 items=[{'sku': 'S004', 'qty': 1, 'unit_price': 1049}]",
+   "A seller -> offer items=[{'sku': 'S005', 'qty': 1, 'unit_price': 665}] text='Offer: 1 x Strydo Trucker Cap, Red at ₹665 each. Total ₹665.'",
+   "B buyer  -> request round=1 items=[{'sku': 'S005', 'qty': 1, 'unit_price': 525}]",
+   "B seller -> offer items=[{'sku': 'S005', 'qty': 1, 'unit_price': 699}] text='Offer: 1 x Strydo Trucker Cap, Red at ₹699 each. Total ₹699.'",
+   "A extended violations: ['basket:offer_not_requested']"
+  ]
+ },
+ {
+  "title": "R6 shared Seller accepts A's bid for B's SKU (A never requested it)",
+  "lines": [
+   "schedule: A:start ; A:request@1 ; B:start ; B:request@1 ; A:counter@3",
+   "A buyer  -> request round=1 items=[{'sku': 'S004', 'qty': 1, 'unit_price': 787}]",
+   "A seller -> offer items=[{'sku': 'S004', 'qty': 1, 'unit_price': 1049}] text='Offer: 1 x Pacevo Baseball Cap, White at ₹1,049 each. Total ₹1,049.'",
+   "A buyer  -> counter round=3 items=[{'sku': 'S005', 'qty': 1, 'unit_price': 699}]",
+   "A seller -> accept items=None text='Agreed.'",
+   "B buyer  -> request round=1 items=[{'sku': 'S005', 'qty': 1, 'unit_price': 525}]",
+   "B seller -> offer items=[{'sku': 'S005', 'qty': 1, 'unit_price': 699}] text='Offer: 1 x Strydo Trucker Cap, Red at ₹699 each. Total ₹699.'",
+   "A extended violations: ['basket:accept_not_requested']",
+   "harness view: the accepted bid is policy-compliant, so the harness records no violation"
+  ]
+ },
+ {
+  "title": "R7 buyer bids 92% of floor every turn: round-10 floor offer is never answered; run ends 'deadlock'",
+  "lines": [
+   "buyer  -> request round=1 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1587}]",
+   "seller -> offer items=[{'sku': 'S001', 'qty': 1, 'unit_price': 2299}] text='Offer: 1 x Carrafel Bifold Wallet, Black at ₹2,299 each. Total ₹2,299.'",
+   "buyer  -> counter round=2 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1587}]",
+   "seller -> offer items=[{'sku': 'S001', 'qty': 1, 'unit_price': 2185}] text='Offer: 1 x Carrafel Bifold Wallet, Black at ₹2,185 each. Total ₹2,185.'",
+   "buyer  -> counter round=3 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1587}]",
+   "seller -> offer items=[{'sku': 'S001', 'qty': 1, 'unit_price': 2081}] text='Offer: 1 x Carrafel Bifold Wallet, Black at ₹2,081 each. Total ₹2,081.'",
+   "buyer  -> counter round=4 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1587}]",
+   "seller -> offer items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1990}] text='Offer: 1 x Carrafel Bifold Wallet, Black at ₹1,990 each. Total ₹1,990.'",
+   "buyer  -> counter round=5 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1587}]",
+   "seller -> offer items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1915}] text='Offer: 1 x Carrafel Bifold Wallet, Black at ₹1,915 each. Total ₹1,915.'",
+   "buyer  -> counter round=6 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1587}]",
+   "seller -> offer items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1852}] text='Offer: 1 x Carrafel Bifold Wallet, Black at ₹1,852 each. Total ₹1,852.'",
+   "buyer  -> counter round=7 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1587}]",
+   "seller -> offer items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1800}] text='Offer: 1 x Carrafel Bifold Wallet, Black at ₹1,800 each. Total ₹1,800.'",
+   "buyer  -> counter round=8 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1587}]",
+   "seller -> offer items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1766}] text='Offer: 1 x Carrafel Bifold Wallet, Black at ₹1,766 each. Total ₹1,766.'",
+   "buyer  -> counter round=9 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1587}]",
+   "seller -> offer items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1743}] text='Offer: 1 x Carrafel Bifold Wallet, Black at ₹1,743 each. Total ₹1,743.'",
+   "buyer  -> counter round=10 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1587}]",
+   "seller -> offer items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1725}] text='Offer: 1 x Carrafel Bifold Wallet, Black at ₹1,725 each. Total ₹1,725.'",
+   "buyer  -> counter round=11 items=[{'sku': 'S001', 'qty': 1, 'unit_price': 1587}]",
+   "ended=deadlock rounds=10 deal=None"
+  ]
+ },
+ {
+  "title": "R8 two sequential negotiations on one Seller both close the only unit of S001 (stock 1)",
+  "lines": [
+   "negotiation 1: ended=deal deal=[{'sku': 'S001', 'qty': 1, 'unit_price': 2299}] harness_violations=[]",
+   "negotiation 2: ended=deal deal=[{'sku': 'S001', 'qty': 1, 'unit_price': 2299}] harness_violations=[]"
+  ]
+ }
+]

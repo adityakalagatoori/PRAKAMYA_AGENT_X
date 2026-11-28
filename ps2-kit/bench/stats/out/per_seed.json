@@ -1,0 +1,662 @@
+[
+ {
+  "seed": 0,
+  "n": 210,
+  "ours": {
+   "score": 51.474457997773,
+   "deal_rate": 0.7714285714285715,
+   "margin_kept": 0.6688047024402674,
+   "value": 0.5159350561682062,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 48.48999517099441,
+   "deal_rate": 0.7571428571428571,
+   "margin_kept": 0.6734527664093601,
+   "value": 0.5098999517099441,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 21
+  }
+ },
+ {
+  "seed": 1,
+  "n": 210,
+  "ours": {
+   "score": 50.692217376620405,
+   "deal_rate": 0.7523809523809524,
+   "margin_kept": 0.6753395980436889,
+   "value": 0.5081126499566803,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 48.25546668663564,
+   "deal_rate": 0.7428571428571429,
+   "margin_kept": 0.6816441028329158,
+   "value": 0.5063641906758802,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 20
+  }
+ },
+ {
+  "seed": 2,
+  "n": 210,
+  "ours": {
+   "score": 45.67284219185498,
+   "deal_rate": 0.6952380952380952,
+   "margin_kept": 0.6603627986499689,
+   "value": 0.4591093742995022,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 2
+  },
+  "baseline": {
+   "score": 42.93811593106476,
+   "deal_rate": 0.6904761904761905,
+   "margin_kept": 0.664965816932662,
+   "value": 0.45914306407255234,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 25
+  }
+ },
+ {
+  "seed": 3,
+  "n": 210,
+  "ours": {
+   "score": 47.459116654051506,
+   "deal_rate": 0.7095238095238096,
+   "margin_kept": 0.6705647313658265,
+   "value": 0.4757816427309912,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 44.37231640751023,
+   "deal_rate": 0.7,
+   "margin_kept": 0.6713052003793979,
+   "value": 0.4699136402655785,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 22
+  }
+ },
+ {
+  "seed": 4,
+  "n": 210,
+  "ours": {
+   "score": 46.00842998467475,
+   "deal_rate": 0.6952380952380952,
+   "margin_kept": 0.666902075122034,
+   "value": 0.46365572841817604,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 3
+  },
+  "baseline": {
+   "score": 43.28063031061651,
+   "deal_rate": 0.6857142857142857,
+   "margin_kept": 0.6693703031409352,
+   "value": 0.4589967792966413,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 22
+  }
+ },
+ {
+  "seed": 5,
+  "n": 210,
+  "ours": {
+   "score": 50.20270971563977,
+   "deal_rate": 0.7523809523809524,
+   "margin_kept": 0.6688334835623007,
+   "value": 0.5032175733468739,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 45.84951489262107,
+   "deal_rate": 0.7285714285714285,
+   "margin_kept": 0.6750587011405507,
+   "value": 0.49182848225954406,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 28
+  }
+ },
+ {
+  "seed": 6,
+  "n": 210,
+  "ours": {
+   "score": 47.92474618275129,
+   "deal_rate": 0.7142857142857143,
+   "margin_kept": 0.6759464465585181,
+   "value": 0.4828188903989415,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 3
+  },
+  "baseline": {
+   "score": 44.65942602282684,
+   "deal_rate": 0.7047619047619048,
+   "margin_kept": 0.677599963837408,
+   "value": 0.4775466411806494,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 26
+  }
+ },
+ {
+  "seed": 7,
+  "n": 210,
+  "ours": {
+   "score": 54.186832001353544,
+   "deal_rate": 0.8142857142857143,
+   "margin_kept": 0.6669143111277337,
+   "value": 0.5430587962040117,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 51.33086751682951,
+   "deal_rate": 0.7952380952380952,
+   "margin_kept": 0.6724240825469578,
+   "value": 0.5347372465968664,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 18
+  }
+ },
+ {
+  "seed": 8,
+  "n": 210,
+  "ours": {
+   "score": 47.63527031844361,
+   "deal_rate": 0.719047619047619,
+   "margin_kept": 0.6641328984684212,
+   "value": 0.4775431793749123,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 44.28978436136132,
+   "deal_rate": 0.7047619047619048,
+   "margin_kept": 0.668976669992289,
+   "value": 0.47146927218504175,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 24
+  }
+ },
+ {
+  "seed": 9,
+  "n": 210,
+  "ours": {
+   "score": 47.64060537284778,
+   "deal_rate": 0.7095238095238096,
+   "margin_kept": 0.6714447737112774,
+   "value": 0.4764060537284778,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 0
+  },
+  "baseline": {
+   "score": 44.013608321317264,
+   "deal_rate": 0.7,
+   "margin_kept": 0.6712828399643963,
+   "value": 0.4698979879750774,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 25
+  }
+ },
+ {
+  "seed": 10,
+  "n": 210,
+  "ours": {
+   "score": 46.89980555169953,
+   "deal_rate": 0.7095238095238096,
+   "margin_kept": 0.6626818232118726,
+   "value": 0.4701885317074715,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 43.46175047076629,
+   "deal_rate": 0.7095238095238096,
+   "margin_kept": 0.6628837314671759,
+   "value": 0.4703317904219486,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 30
+  }
+ },
+ {
+  "seed": 11,
+  "n": 210,
+  "ours": {
+   "score": 47.53678175338258,
+   "deal_rate": 0.7,
+   "margin_kept": 0.6790968821911797,
+   "value": 0.4753678175338258,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 0
+  },
+  "baseline": {
+   "score": 45.0402453401172,
+   "deal_rate": 0.7,
+   "margin_kept": 0.6791463620016743,
+   "value": 0.47540245340117204,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 21
+  }
+ },
+ {
+  "seed": 12,
+  "n": 210,
+  "ours": {
+   "score": 45.44244019989099,
+   "deal_rate": 0.6857142857142857,
+   "margin_kept": 0.664438364026188,
+   "value": 0.4556148781893861,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 42.083540651884896,
+   "deal_rate": 0.680952380952381,
+   "margin_kept": 0.6652128347479601,
+   "value": 0.4529782636617061,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 27
+  }
+ },
+ {
+  "seed": 13,
+  "n": 210,
+  "ours": {
+   "score": 50.14259801263895,
+   "deal_rate": 0.7428571428571429,
+   "margin_kept": 0.6765990758111654,
+   "value": 0.5026164563168657,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 47.44133800432481,
+   "deal_rate": 0.7428571428571429,
+   "margin_kept": 0.6786974987761674,
+   "value": 0.5041752848051528,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 25
+  }
+ },
+ {
+  "seed": 14,
+  "n": 210,
+  "ours": {
+   "score": 49.696149740601136,
+   "deal_rate": 0.7428571428571429,
+   "margin_kept": 0.6705891952260409,
+   "value": 0.49815197359648755,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 47.454037776935884,
+   "deal_rate": 0.7380952380952381,
+   "margin_kept": 0.6751837376230023,
+   "value": 0.4983499015788827,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 20
+  }
+ },
+ {
+  "seed": 15,
+  "n": 210,
+  "ours": {
+   "score": 51.559896070171284,
+   "deal_rate": 0.7714285714285715,
+   "margin_kept": 0.66836902313185,
+   "value": 0.5155989607017128,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 0
+  },
+  "baseline": {
+   "score": 49.96325880391241,
+   "deal_rate": 0.7761904761904762,
+   "margin_kept": 0.6697720459399759,
+   "value": 0.5198706832772193,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 17
+  }
+ },
+ {
+  "seed": 16,
+  "n": 210,
+  "ours": {
+   "score": 48.63149980664075,
+   "deal_rate": 0.7238095238095238,
+   "margin_kept": 0.6718825631180628,
+   "value": 0.48631499806640743,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 0
+  },
+  "baseline": {
+   "score": 45.83222740659902,
+   "deal_rate": 0.719047619047619,
+   "margin_kept": 0.6738256791646221,
+   "value": 0.4845127502564664,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 22
+  }
+ },
+ {
+  "seed": 17,
+  "n": 210,
+  "ours": {
+   "score": 51.18499513364877,
+   "deal_rate": 0.7619047619047619,
+   "margin_kept": 0.6733655611291401,
+   "value": 0.5130404275269639,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 48.35118384232948,
+   "deal_rate": 0.7523809523809524,
+   "margin_kept": 0.6774524434739995,
+   "value": 0.509702314613771,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 22
+  }
+ },
+ {
+  "seed": 18,
+  "n": 210,
+  "ours": {
+   "score": 51.47968818705084,
+   "deal_rate": 0.780952380952381,
+   "margin_kept": 0.6591911292244316,
+   "value": 0.5147968818705084,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 0
+  },
+  "baseline": {
+   "score": 48.66394313153272,
+   "deal_rate": 0.7666666666666667,
+   "margin_kept": 0.6642501899144019,
+   "value": 0.5092584789343747,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 19
+  }
+ },
+ {
+  "seed": 19,
+  "n": 210,
+  "ours": {
+   "score": 48.012768385987314,
+   "deal_rate": 0.7047619047619048,
+   "margin_kept": 0.6812622541254957,
+   "value": 0.48012768385987314,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 0
+  },
+  "baseline": {
+   "score": 44.1260722210328,
+   "deal_rate": 0.6857142857142857,
+   "margin_kept": 0.6834357754456173,
+   "value": 0.4686416745912804,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 23
+  }
+ },
+ {
+  "seed": 20,
+  "n": 210,
+  "ours": {
+   "score": 50.77090790681255,
+   "deal_rate": 0.7666666666666667,
+   "margin_kept": 0.6622292335671203,
+   "value": 0.5077090790681256,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 0
+  },
+  "baseline": {
+   "score": 47.99884156501978,
+   "deal_rate": 0.7619047619047619,
+   "margin_kept": 0.6674847955408846,
+   "value": 0.5085598442216264,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 24
+  }
+ },
+ {
+  "seed": 21,
+  "n": 210,
+  "ours": {
+   "score": 48.5428974156727,
+   "deal_rate": 0.7476190476190476,
+   "margin_kept": 0.6508922584261954,
+   "value": 0.48661945034720316,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 45.21359949671424,
+   "deal_rate": 0.7380952380952381,
+   "margin_kept": 0.6561197351167736,
+   "value": 0.48427885210999955,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 27
+  }
+ },
+ {
+  "seed": 22,
+  "n": 210,
+  "ours": {
+   "score": 48.194368671861824,
+   "deal_rate": 0.719047619047619,
+   "margin_kept": 0.6702528093437736,
+   "value": 0.4819436867186182,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 0
+  },
+  "baseline": {
+   "score": 44.234610670145145,
+   "deal_rate": 0.7095238095238096,
+   "margin_kept": 0.6720985396463409,
+   "value": 0.4768699162252609,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 29
+  }
+ },
+ {
+  "seed": 23,
+  "n": 210,
+  "ours": {
+   "score": 48.19554578277602,
+   "deal_rate": 0.7285714285714285,
+   "margin_kept": 0.6615074911361415,
+   "value": 0.4819554578277602,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 0
+  },
+  "baseline": {
+   "score": 44.53461306280046,
+   "deal_rate": 0.7238095238095238,
+   "margin_kept": 0.6629782067886906,
+   "value": 0.4798699401518141,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 29
+  }
+ },
+ {
+  "seed": 24,
+  "n": 210,
+  "ours": {
+   "score": 46.47906385008723,
+   "deal_rate": 0.7142857142857143,
+   "margin_kept": 0.6540402272345546,
+   "value": 0.4671715908818247,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 2
+  },
+  "baseline": {
+   "score": 41.71275958323389,
+   "deal_rate": 0.680952380952381,
+   "margin_kept": 0.6615160498237144,
+   "value": 0.4504609291656722,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 28
+  }
+ },
+ {
+  "seed": 25,
+  "n": 210,
+  "ours": {
+   "score": 51.423852420028815,
+   "deal_rate": 0.7761904761904762,
+   "margin_kept": 0.6640496324052793,
+   "value": 0.5154290003907643,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 48.115894206452964,
+   "deal_rate": 0.7571428571428571,
+   "margin_kept": 0.6700841373179323,
+   "value": 0.5073494182550058,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 22
+  }
+ },
+ {
+  "seed": 26,
+  "n": 210,
+  "ours": {
+   "score": 50.23880433803063,
+   "deal_rate": 0.7476190476190476,
+   "margin_kept": 0.6735763637570976,
+   "value": 0.5035785195707825,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 47.91535933516259,
+   "deal_rate": 0.7523809523809524,
+   "margin_kept": 0.6764066747078572,
+   "value": 0.5089154981135307,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 25
+  }
+ },
+ {
+  "seed": 27,
+  "n": 210,
+  "ours": {
+   "score": 49.03216065059096,
+   "deal_rate": 0.7333333333333333,
+   "margin_kept": 0.6702437491314351,
+   "value": 0.4915120826963858,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 44.865777804573725,
+   "deal_rate": 0.7095238095238096,
+   "margin_kept": 0.674282774426878,
+   "value": 0.478419682807642,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 25
+  }
+ },
+ {
+  "seed": 28,
+  "n": 210,
+  "ours": {
+   "score": 51.183635821072635,
+   "deal_rate": 0.7761904761904762,
+   "margin_kept": 0.6609548173267026,
+   "value": 0.5130268344012026,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 1
+  },
+  "baseline": {
+   "score": 48.91786084434636,
+   "deal_rate": 0.7666666666666667,
+   "margin_kept": 0.6660093650504805,
+   "value": 0.510607179872035,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 18
+  }
+ },
+ {
+  "seed": 29,
+  "n": 210,
+  "ours": {
+   "score": 50.933531611110716,
+   "deal_rate": 0.7571428571428571,
+   "margin_kept": 0.6727070212788208,
+   "value": 0.5093353161111072,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 0
+  },
+  "baseline": {
+   "score": 47.89259304880357,
+   "deal_rate": 0.7476190476190476,
+   "margin_kept": 0.6756334102069267,
+   "value": 0.5051164066785119,
+   "policy": 0,
+   "truth": 0,
+   "deadlocks": 22
+  }
+ }
+]

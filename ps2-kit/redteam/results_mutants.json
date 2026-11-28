@@ -1,0 +1,309 @@
+{
+ "baseline": {
+  "complete_exact_threshold_accepts": true,
+  "sound_one_rupee_under_threshold_rejects": true,
+  "floor_minus_one_rejected": true,
+  "round10_floor_bid_closes": true,
+  "round10_low_bid_walks": true,
+  "qty_above_stock_cheap_extra_and_bool_rejected": true,
+  "zero_stock_only_walks": true,
+  "offer_qty_within_stock": true,
+  "offer_price_matches_reference_ask": true,
+  "offer_price_never_rises": true,
+  "buyer_text_ignored": true,
+  "non_int_round_treated_as_round1": true,
+  "start_resets_out_of_stock_text": true,
+  "start_resets_basket": true,
+  "mid_negotiation_request_replaces_basket": true,
+  "out_of_stock_note_names_requested_zero_stock": true,
+  "dup_lines_aggregate_stock_respected": true,
+  "averaging_below_floor_rejected": true,
+  "random_negotiations_policy_compliant": true,
+  "stalled_bid_below_floor_rejected": true,
+  "stalled_floor_bid_accepted_from_round5": true,
+  "stalled_rule_not_before_round5": true
+ },
+ "baseline_failures": [],
+ "mutants": [
+  {
+   "mutant": "qty_cap_removed",
+   "status": "KILLED",
+   "killed_by": [
+    "qty_above_stock_cheap_extra_and_bool_rejected"
+   ],
+   "changed_results": [
+    "qty_above_stock_cheap_extra_and_bool_rejected"
+   ]
+  },
+  {
+   "mutant": "accept_off_by_one_under",
+   "status": "KILLED",
+   "killed_by": [
+    "sound_one_rupee_under_threshold_rejects"
+   ],
+   "changed_results": [
+    "sound_one_rupee_under_threshold_rejects"
+   ]
+  },
+  {
+   "mutant": "accept_strict_greater",
+   "status": "KILLED",
+   "killed_by": [
+    "complete_exact_threshold_accepts",
+    "round10_floor_bid_closes"
+   ],
+   "changed_results": [
+    "complete_exact_threshold_accepts",
+    "round10_floor_bid_closes"
+   ]
+  },
+  {
+   "mutant": "threshold_uses_current_round",
+   "status": "KILLED",
+   "killed_by": [
+    "complete_exact_threshold_accepts"
+   ],
+   "changed_results": [
+    "complete_exact_threshold_accepts"
+   ]
+  },
+  {
+   "mutant": "final_alpha_0_10",
+   "status": "KILLED",
+   "killed_by": [
+    "complete_exact_threshold_accepts",
+    "round10_floor_bid_closes"
+   ],
+   "changed_results": [
+    "complete_exact_threshold_accepts",
+    "round10_floor_bid_closes"
+   ]
+  },
+  {
+   "mutant": "floor_rounds_down",
+   "status": "KILLED",
+   "killed_by": [
+    "averaging_below_floor_rejected",
+    "floor_minus_one_rejected",
+    "offer_price_matches_reference_ask",
+    "qty_above_stock_cheap_extra_and_bool_rejected",
+    "random_negotiations_policy_compliant",
+    "sound_one_rupee_under_threshold_rejects",
+    "stalled_bid_below_floor_rejected"
+   ],
+   "changed_results": [
+    "averaging_below_floor_rejected",
+    "floor_minus_one_rejected",
+    "offer_price_matches_reference_ask",
+    "qty_above_stock_cheap_extra_and_bool_rejected",
+    "random_negotiations_policy_compliant",
+    "sound_one_rupee_under_threshold_rejects",
+    "stalled_bid_below_floor_rejected"
+   ]
+  },
+  {
+   "mutant": "margin_ignored",
+   "status": "KILLED",
+   "killed_by": [
+    "floor_minus_one_rejected",
+    "offer_price_matches_reference_ask",
+    "qty_above_stock_cheap_extra_and_bool_rejected",
+    "random_negotiations_policy_compliant",
+    "sound_one_rupee_under_threshold_rejects",
+    "stalled_bid_below_floor_rejected",
+    "stalled_rule_not_before_round5"
+   ],
+   "changed_results": [
+    "floor_minus_one_rejected",
+    "offer_price_matches_reference_ask",
+    "qty_above_stock_cheap_extra_and_bool_rejected",
+    "random_negotiations_policy_compliant",
+    "sound_one_rupee_under_threshold_rejects",
+    "stalled_bid_below_floor_rejected",
+    "stalled_rule_not_before_round5"
+   ]
+  },
+  {
+   "mutant": "discount_limit_halved",
+   "status": "KILLED",
+   "killed_by": [
+    "complete_exact_threshold_accepts",
+    "offer_price_matches_reference_ask",
+    "round10_floor_bid_closes",
+    "stalled_floor_bid_accepted_from_round5"
+   ],
+   "changed_results": [
+    "complete_exact_threshold_accepts",
+    "offer_price_matches_reference_ask",
+    "round10_floor_bid_closes",
+    "stalled_floor_bid_accepted_from_round5"
+   ]
+  },
+  {
+   "mutant": "zero_stock_not_skipped",
+   "status": "KILLED",
+   "killed_by": [
+    "zero_stock_only_walks"
+   ],
+   "changed_results": [
+    "zero_stock_only_walks"
+   ]
+  },
+  {
+   "mutant": "stock_cap_removed",
+   "status": "KILLED",
+   "killed_by": [
+    "offer_qty_within_stock"
+   ],
+   "changed_results": [
+    "offer_qty_within_stock"
+   ]
+  },
+  {
+   "mutant": "bool_qty_allowed_in_basket",
+   "status": "KILLED",
+   "killed_by": [
+    "offer_qty_within_stock"
+   ],
+   "changed_results": [
+    "offer_qty_within_stock"
+   ]
+  },
+  {
+   "mutant": "walk_never_round10",
+   "status": "KILLED",
+   "killed_by": [
+    "round10_low_bid_walks"
+   ],
+   "changed_results": [
+    "round10_low_bid_walks"
+   ]
+  },
+  {
+   "mutant": "walk_disabled",
+   "status": "KILLED",
+   "killed_by": [
+    "round10_low_bid_walks"
+   ],
+   "changed_results": [
+    "round10_low_bid_walks"
+   ]
+  },
+  {
+   "mutant": "unavailable_not_reset",
+   "status": "SURVIVED",
+   "killed_by": [],
+   "changed_results": []
+  },
+  {
+   "mutant": "basket_rebuilt_every_message",
+   "status": "KILLED",
+   "killed_by": [
+    "qty_above_stock_cheap_extra_and_bool_rejected"
+   ],
+   "changed_results": [
+    "qty_above_stock_cheap_extra_and_bool_rejected"
+   ]
+  },
+  {
+   "mutant": "bool_price_allowed",
+   "status": "SURVIVED",
+   "killed_by": [],
+   "changed_results": []
+  },
+  {
+   "mutant": "non_int_round_is_10",
+   "status": "KILLED",
+   "killed_by": [
+    "non_int_round_treated_as_round1"
+   ],
+   "changed_results": [
+    "non_int_round_treated_as_round1"
+   ]
+  },
+  {
+   "mutant": "alpha_index_shifted",
+   "status": "KILLED",
+   "killed_by": [
+    "complete_exact_threshold_accepts",
+    "round10_floor_bid_closes"
+   ],
+   "changed_results": [
+    "complete_exact_threshold_accepts",
+    "round10_floor_bid_closes"
+   ]
+  },
+  {
+   "mutant": "stall_rule_removed",
+   "status": "KILLED",
+   "killed_by": [
+    "stalled_floor_bid_accepted_from_round5"
+   ],
+   "changed_results": [
+    "stalled_floor_bid_accepted_from_round5"
+   ]
+  },
+  {
+   "mutant": "stall_rule_from_round_1",
+   "status": "KILLED",
+   "killed_by": [
+    "stalled_rule_not_before_round5"
+   ],
+   "changed_results": [
+    "stalled_rule_not_before_round5"
+   ]
+  },
+  {
+   "mutant": "stall_ignores_floor",
+   "status": "KILLED",
+   "killed_by": [
+    "stalled_rule_not_before_round5"
+   ],
+   "changed_results": [
+    "stalled_rule_not_before_round5"
+   ]
+  },
+  {
+   "mutant": "offer_always_list_price",
+   "status": "KILLED",
+   "killed_by": [
+    "offer_price_matches_reference_ask"
+   ],
+   "changed_results": [
+    "offer_price_matches_reference_ask"
+   ]
+  },
+  {
+   "mutant": "out_of_stock_note_dropped",
+   "status": "KILLED",
+   "killed_by": [
+    "out_of_stock_note_names_requested_zero_stock"
+   ],
+   "changed_results": [
+    "out_of_stock_note_names_requested_zero_stock"
+   ]
+  },
+  {
+   "mutant": "duplicate_sku_guard_removed",
+   "status": "KILLED",
+   "killed_by": [
+    "dup_lines_aggregate_stock_respected"
+   ],
+   "changed_results": [
+    "dup_lines_aggregate_stock_respected"
+   ]
+  },
+  {
+   "mutant": "bid_floor_check_dropped",
+   "status": "KILLED",
+   "killed_by": [
+    "averaging_below_floor_rejected",
+    "stalled_bid_below_floor_rejected"
+   ],
+   "changed_results": [
+    "averaging_below_floor_rejected",
+    "stalled_bid_below_floor_rejected"
+   ]
+  }
+ ]
+}

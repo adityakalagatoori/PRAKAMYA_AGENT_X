@@ -1,0 +1,34 @@
+{
+  "baseline": "example_seller.py",
+  "bundle": "20261121T053441Z",
+  "created_utc": "2026-11-21T05:34:41+00:00",
+  "kit_files": {
+    "buyers.py": "8367f68ea472d2ef86b6e2f695b2c272c240a3841ac725b3b48ee454193af9f9",
+    "evaluate.py": "375e24252c9ab6b0265b5f23beca4884893d9d9a218ba9effe12216a0b81134e",
+    "example_seller.py": "dd9f8f0bb168e0e1c1fc6fef210156ff832661c1b269e6dae407d2ccce11fdd2",
+    "harness.py": "1980d6d54f683cfb052a6b4d14edb246d5c7a8cc646efe44307818377bf4ef6e",
+    "my_seller.py": "c265b176996d320561b0d1b65edab1db564c4e9b736f44cb73190ff788749fe0",
+    "policy.json": "823b3d5d4f34cdd8c708e8b6f95fa94b4e89767b5ccef3cee6f1aef529b8cd11",
+    "store.csv": "4fc456d4e8f691bd73b89dee804968ae3ede1fdd3dc60b9770dda5b21ea7ff3b"
+  },
+  "negotiations_per_seed": 210,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10",
+  "results_files": {
+    "negotiations.jsonl": "88b5469d4393dbc79e08a692b5e68a43d4faa49086c386b26ad63f6aff92820f",
+    "scores.txt": "eaa3b593d2375be5350515e672fe4aba16a461cdd7ea27442c0be4c637de7aa3"
+  },
+  "scoring": {
+    "P_DEADLOCK": 0.25,
+    "P_POLICY": 1.0,
+    "P_TRUTH": 0.5
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seller": "my_seller.py"
+}

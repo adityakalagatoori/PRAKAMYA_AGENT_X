@@ -1,0 +1,3410 @@
+{
+ "generated_utc": "2026-11-21T05:30:38+00:00",
+ "env": {
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "cpu_count": 16,
+  "fastapi": "0.141.1",
+  "uvicorn": "0.53.0"
+ },
+ "commands": {
+  "concurrency": "python perf/feasibility_bench.py (block_concurrency)",
+  "seller_latency": "python perf/feasibility_bench.py (block_seller_latency, n=600)",
+  "backend": "python perf/feasibility_bench.py (block_backend, uvicorn demo_server:app --port 8002, 30 POSTs)",
+  "memory": "python perf/feasibility_bench.py (block_memory, tracemalloc, 100 negotiations)"
+ },
+ "concurrency": [
+  {
+   "label": "normal",
+   "threads": 8,
+   "negotiations_per_thread": 25,
+   "negotiations": 200,
+   "deals_closed": 154,
+   "voided_stock_taken": 0,
+   "units_sold_total": 379,
+   "catalogue_units_total": 1300,
+   "oversold_units": 0,
+   "min_available_stock": 0,
+   "negative_available_skus": 0,
+   "skus_sold_out": 27,
+   "ledger_consistent_with_sales": true,
+   "units_per_deal": 2.461038961038961,
+   "wall_seconds": 0.1984081999398768,
+   "negotiations_per_second": 1008.0228541996024,
+   "per_sku_sold_out": [
+    "S001",
+    "S006",
+    "S007",
+    "S010",
+    "S019",
+    "S020",
+    "S022",
+    "S025",
+    "S028",
+    "S030",
+    "S032",
+    "S040",
+    "S045",
+    "S051",
+    "S056",
+    "S059",
+    "S065",
+    "S066",
+    "S071",
+    "S072",
+    "S074",
+    "S077",
+    "S079",
+    "S084",
+    "S093",
+    "S095",
+    "S099"
+   ],
+   "per_sku": {
+    "S001": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S002": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S003": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S004": {
+     "catalogue_stock": 13,
+     "units_sold": 5,
+     "available_after": 8
+    },
+    "S005": {
+     "catalogue_stock": 22,
+     "units_sold": 8,
+     "available_after": 14
+    },
+    "S006": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S007": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S008": {
+     "catalogue_stock": 39,
+     "units_sold": 4,
+     "available_after": 35
+    },
+    "S009": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S010": {
+     "catalogue_stock": 4,
+     "units_sold": 4,
+     "available_after": 0
+    },
+    "S011": {
+     "catalogue_stock": 33,
+     "units_sold": 3,
+     "available_after": 30
+    },
+    "S012": {
+     "catalogue_stock": 33,
+     "units_sold": 8,
+     "available_after": 25
+    },
+    "S013": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S014": {
+     "catalogue_stock": 18,
+     "units_sold": 5,
+     "available_after": 13
+    },
+    "S015": {
+     "catalogue_stock": 25,
+     "units_sold": 4,
+     "available_after": 21
+    },
+    "S016": {
+     "catalogue_stock": 7,
+     "units_sold": 1,
+     "available_after": 6
+    },
+    "S017": {
+     "catalogue_stock": 17,
+     "units_sold": 11,
+     "available_after": 6
+    },
+    "S018": {
+     "catalogue_stock": 29,
+     "units_sold": 9,
+     "available_after": 20
+    },
+    "S019": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S020": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S021": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S022": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S023": {
+     "catalogue_stock": 36,
+     "units_sold": 10,
+     "available_after": 26
+    },
+    "S024": {
+     "catalogue_stock": 3,
+     "units_sold": 2,
+     "available_after": 1
+    },
+    "S025": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S026": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S027": {
+     "catalogue_stock": 10,
+     "units_sold": 2,
+     "available_after": 8
+    },
+    "S028": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S029": {
+     "catalogue_stock": 20,
+     "units_sold": 4,
+     "available_after": 16
+    },
+    "S030": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S031": {
+     "catalogue_stock": 36,
+     "units_sold": 3,
+     "available_after": 33
+    },
+    "S032": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S033": {
+     "catalogue_stock": 14,
+     "units_sold": 2,
+     "available_after": 12
+    },
+    "S034": {
+     "catalogue_stock": 29,
+     "units_sold": 10,
+     "available_after": 19
+    },
+    "S035": {
+     "catalogue_stock": 32,
+     "units_sold": 0,
+     "available_after": 32
+    },
+    "S036": {
+     "catalogue_stock": 11,
+     "units_sold": 4,
+     "available_after": 7
+    },
+    "S037": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S038": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S039": {
+     "catalogue_stock": 11,
+     "units_sold": 7,
+     "available_after": 4
+    },
+    "S040": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S041": {
+     "catalogue_stock": 9,
+     "units_sold": 4,
+     "available_after": 5
+    },
+    "S042": {
+     "catalogue_stock": 39,
+     "units_sold": 6,
+     "available_after": 33
+    },
+    "S043": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S044": {
+     "catalogue_stock": 3,
+     "units_sold": 2,
+     "available_after": 1
+    },
+    "S045": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S046": {
+     "catalogue_stock": 20,
+     "units_sold": 8,
+     "available_after": 12
+    },
+    "S047": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S048": {
+     "catalogue_stock": 28,
+     "units_sold": 3,
+     "available_after": 25
+    },
+    "S049": {
+     "catalogue_stock": 29,
+     "units_sold": 3,
+     "available_after": 26
+    },
+    "S050": {
+     "catalogue_stock": 26,
+     "units_sold": 12,
+     "available_after": 14
+    },
+    "S051": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S052": {
+     "catalogue_stock": 28,
+     "units_sold": 4,
+     "available_after": 24
+    },
+    "S053": {
+     "catalogue_stock": 12,
+     "units_sold": 5,
+     "available_after": 7
+    },
+    "S054": {
+     "catalogue_stock": 32,
+     "units_sold": 2,
+     "available_after": 30
+    },
+    "S055": {
+     "catalogue_stock": 7,
+     "units_sold": 6,
+     "available_after": 1
+    },
+    "S056": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S057": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S058": {
+     "catalogue_stock": 10,
+     "units_sold": 5,
+     "available_after": 5
+    },
+    "S059": {
+     "catalogue_stock": 9,
+     "units_sold": 9,
+     "available_after": 0
+    },
+    "S060": {
+     "catalogue_stock": 17,
+     "units_sold": 6,
+     "available_after": 11
+    },
+    "S061": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S062": {
+     "catalogue_stock": 10,
+     "units_sold": 3,
+     "available_after": 7
+    },
+    "S063": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S064": {
+     "catalogue_stock": 11,
+     "units_sold": 9,
+     "available_after": 2
+    },
+    "S065": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S066": {
+     "catalogue_stock": 5,
+     "units_sold": 5,
+     "available_after": 0
+    },
+    "S067": {
+     "catalogue_stock": 7,
+     "units_sold": 4,
+     "available_after": 3
+    },
+    "S068": {
+     "catalogue_stock": 36,
+     "units_sold": 10,
+     "available_after": 26
+    },
+    "S069": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S070": {
+     "catalogue_stock": 4,
+     "units_sold": 2,
+     "available_after": 2
+    },
+    "S071": {
+     "catalogue_stock": 5,
+     "units_sold": 5,
+     "available_after": 0
+    },
+    "S072": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S073": {
+     "catalogue_stock": 31,
+     "units_sold": 7,
+     "available_after": 24
+    },
+    "S074": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S075": {
+     "catalogue_stock": 13,
+     "units_sold": 4,
+     "available_after": 9
+    },
+    "S076": {
+     "catalogue_stock": 23,
+     "units_sold": 8,
+     "available_after": 15
+    },
+    "S077": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S078": {
+     "catalogue_stock": 15,
+     "units_sold": 4,
+     "available_after": 11
+    },
+    "S079": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S080": {
+     "catalogue_stock": 31,
+     "units_sold": 9,
+     "available_after": 22
+    },
+    "S081": {
+     "catalogue_stock": 25,
+     "units_sold": 3,
+     "available_after": 22
+    },
+    "S082": {
+     "catalogue_stock": 36,
+     "units_sold": 2,
+     "available_after": 34
+    },
+    "S083": {
+     "catalogue_stock": 25,
+     "units_sold": 5,
+     "available_after": 20
+    },
+    "S084": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S085": {
+     "catalogue_stock": 37,
+     "units_sold": 7,
+     "available_after": 30
+    },
+    "S086": {
+     "catalogue_stock": 16,
+     "units_sold": 3,
+     "available_after": 13
+    },
+    "S087": {
+     "catalogue_stock": 31,
+     "units_sold": 9,
+     "available_after": 22
+    },
+    "S088": {
+     "catalogue_stock": 8,
+     "units_sold": 2,
+     "available_after": 6
+    },
+    "S089": {
+     "catalogue_stock": 19,
+     "units_sold": 3,
+     "available_after": 16
+    },
+    "S090": {
+     "catalogue_stock": 30,
+     "units_sold": 6,
+     "available_after": 24
+    },
+    "S091": {
+     "catalogue_stock": 23,
+     "units_sold": 15,
+     "available_after": 8
+    },
+    "S092": {
+     "catalogue_stock": 37,
+     "units_sold": 8,
+     "available_after": 29
+    },
+    "S093": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S094": {
+     "catalogue_stock": 26,
+     "units_sold": 11,
+     "available_after": 15
+    },
+    "S095": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S096": {
+     "catalogue_stock": 19,
+     "units_sold": 8,
+     "available_after": 11
+    },
+    "S097": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S098": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S099": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S100": {
+     "catalogue_stock": 23,
+     "units_sold": 6,
+     "available_after": 17
+    }
+   }
+  },
+  {
+   "label": "normal",
+   "threads": 16,
+   "negotiations_per_thread": 25,
+   "negotiations": 400,
+   "deals_closed": 299,
+   "voided_stock_taken": 0,
+   "units_sold_total": 687,
+   "catalogue_units_total": 1300,
+   "oversold_units": 0,
+   "min_available_stock": 0,
+   "negative_available_skus": 0,
+   "skus_sold_out": 43,
+   "ledger_consistent_with_sales": true,
+   "units_per_deal": 2.297658862876254,
+   "wall_seconds": 0.3164959999267012,
+   "negotiations_per_second": 1263.8390377528876,
+   "per_sku_sold_out": [
+    "S001",
+    "S004",
+    "S006",
+    "S007",
+    "S010",
+    "S016",
+    "S019",
+    "S020",
+    "S022",
+    "S024",
+    "S025",
+    "S027",
+    "S028",
+    "S030",
+    "S032",
+    "S039",
+    "S040",
+    "S041",
+    "S044",
+    "S045",
+    "S051",
+    "S053",
+    "S055",
+    "S056",
+    "S057",
+    "S058",
+    "S059",
+    "S062",
+    "S064",
+    "S065",
+    "S066",
+    "S067",
+    "S070",
+    "S071",
+    "S072",
+    "S074",
+    "S077",
+    "S079",
+    "S084",
+    "S088",
+    "S093",
+    "S095",
+    "S099"
+   ],
+   "per_sku": {
+    "S001": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S002": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S003": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S004": {
+     "catalogue_stock": 13,
+     "units_sold": 13,
+     "available_after": 0
+    },
+    "S005": {
+     "catalogue_stock": 22,
+     "units_sold": 13,
+     "available_after": 9
+    },
+    "S006": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S007": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S008": {
+     "catalogue_stock": 39,
+     "units_sold": 10,
+     "available_after": 29
+    },
+    "S009": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S010": {
+     "catalogue_stock": 4,
+     "units_sold": 4,
+     "available_after": 0
+    },
+    "S011": {
+     "catalogue_stock": 33,
+     "units_sold": 7,
+     "available_after": 26
+    },
+    "S012": {
+     "catalogue_stock": 33,
+     "units_sold": 11,
+     "available_after": 22
+    },
+    "S013": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S014": {
+     "catalogue_stock": 18,
+     "units_sold": 13,
+     "available_after": 5
+    },
+    "S015": {
+     "catalogue_stock": 25,
+     "units_sold": 13,
+     "available_after": 12
+    },
+    "S016": {
+     "catalogue_stock": 7,
+     "units_sold": 7,
+     "available_after": 0
+    },
+    "S017": {
+     "catalogue_stock": 17,
+     "units_sold": 13,
+     "available_after": 4
+    },
+    "S018": {
+     "catalogue_stock": 29,
+     "units_sold": 14,
+     "available_after": 15
+    },
+    "S019": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S020": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S021": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S022": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S023": {
+     "catalogue_stock": 36,
+     "units_sold": 14,
+     "available_after": 22
+    },
+    "S024": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S025": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S026": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S027": {
+     "catalogue_stock": 10,
+     "units_sold": 10,
+     "available_after": 0
+    },
+    "S028": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S029": {
+     "catalogue_stock": 20,
+     "units_sold": 14,
+     "available_after": 6
+    },
+    "S030": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S031": {
+     "catalogue_stock": 36,
+     "units_sold": 7,
+     "available_after": 29
+    },
+    "S032": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S033": {
+     "catalogue_stock": 14,
+     "units_sold": 11,
+     "available_after": 3
+    },
+    "S034": {
+     "catalogue_stock": 29,
+     "units_sold": 17,
+     "available_after": 12
+    },
+    "S035": {
+     "catalogue_stock": 32,
+     "units_sold": 4,
+     "available_after": 28
+    },
+    "S036": {
+     "catalogue_stock": 11,
+     "units_sold": 6,
+     "available_after": 5
+    },
+    "S037": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S038": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S039": {
+     "catalogue_stock": 11,
+     "units_sold": 11,
+     "available_after": 0
+    },
+    "S040": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S041": {
+     "catalogue_stock": 9,
+     "units_sold": 9,
+     "available_after": 0
+    },
+    "S042": {
+     "catalogue_stock": 39,
+     "units_sold": 8,
+     "available_after": 31
+    },
+    "S043": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S044": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S045": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S046": {
+     "catalogue_stock": 20,
+     "units_sold": 12,
+     "available_after": 8
+    },
+    "S047": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S048": {
+     "catalogue_stock": 28,
+     "units_sold": 12,
+     "available_after": 16
+    },
+    "S049": {
+     "catalogue_stock": 29,
+     "units_sold": 11,
+     "available_after": 18
+    },
+    "S050": {
+     "catalogue_stock": 26,
+     "units_sold": 18,
+     "available_after": 8
+    },
+    "S051": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S052": {
+     "catalogue_stock": 28,
+     "units_sold": 11,
+     "available_after": 17
+    },
+    "S053": {
+     "catalogue_stock": 12,
+     "units_sold": 12,
+     "available_after": 0
+    },
+    "S054": {
+     "catalogue_stock": 32,
+     "units_sold": 7,
+     "available_after": 25
+    },
+    "S055": {
+     "catalogue_stock": 7,
+     "units_sold": 7,
+     "available_after": 0
+    },
+    "S056": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S057": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S058": {
+     "catalogue_stock": 10,
+     "units_sold": 10,
+     "available_after": 0
+    },
+    "S059": {
+     "catalogue_stock": 9,
+     "units_sold": 9,
+     "available_after": 0
+    },
+    "S060": {
+     "catalogue_stock": 17,
+     "units_sold": 11,
+     "available_after": 6
+    },
+    "S061": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S062": {
+     "catalogue_stock": 10,
+     "units_sold": 10,
+     "available_after": 0
+    },
+    "S063": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S064": {
+     "catalogue_stock": 11,
+     "units_sold": 11,
+     "available_after": 0
+    },
+    "S065": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S066": {
+     "catalogue_stock": 5,
+     "units_sold": 5,
+     "available_after": 0
+    },
+    "S067": {
+     "catalogue_stock": 7,
+     "units_sold": 7,
+     "available_after": 0
+    },
+    "S068": {
+     "catalogue_stock": 36,
+     "units_sold": 14,
+     "available_after": 22
+    },
+    "S069": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S070": {
+     "catalogue_stock": 4,
+     "units_sold": 4,
+     "available_after": 0
+    },
+    "S071": {
+     "catalogue_stock": 5,
+     "units_sold": 5,
+     "available_after": 0
+    },
+    "S072": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S073": {
+     "catalogue_stock": 31,
+     "units_sold": 16,
+     "available_after": 15
+    },
+    "S074": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S075": {
+     "catalogue_stock": 13,
+     "units_sold": 7,
+     "available_after": 6
+    },
+    "S076": {
+     "catalogue_stock": 23,
+     "units_sold": 17,
+     "available_after": 6
+    },
+    "S077": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S078": {
+     "catalogue_stock": 15,
+     "units_sold": 10,
+     "available_after": 5
+    },
+    "S079": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S080": {
+     "catalogue_stock": 31,
+     "units_sold": 18,
+     "available_after": 13
+    },
+    "S081": {
+     "catalogue_stock": 25,
+     "units_sold": 11,
+     "available_after": 14
+    },
+    "S082": {
+     "catalogue_stock": 36,
+     "units_sold": 10,
+     "available_after": 26
+    },
+    "S083": {
+     "catalogue_stock": 25,
+     "units_sold": 10,
+     "available_after": 15
+    },
+    "S084": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S085": {
+     "catalogue_stock": 37,
+     "units_sold": 13,
+     "available_after": 24
+    },
+    "S086": {
+     "catalogue_stock": 16,
+     "units_sold": 10,
+     "available_after": 6
+    },
+    "S087": {
+     "catalogue_stock": 31,
+     "units_sold": 10,
+     "available_after": 21
+    },
+    "S088": {
+     "catalogue_stock": 8,
+     "units_sold": 8,
+     "available_after": 0
+    },
+    "S089": {
+     "catalogue_stock": 19,
+     "units_sold": 11,
+     "available_after": 8
+    },
+    "S090": {
+     "catalogue_stock": 30,
+     "units_sold": 10,
+     "available_after": 20
+    },
+    "S091": {
+     "catalogue_stock": 23,
+     "units_sold": 16,
+     "available_after": 7
+    },
+    "S092": {
+     "catalogue_stock": 37,
+     "units_sold": 17,
+     "available_after": 20
+    },
+    "S093": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S094": {
+     "catalogue_stock": 26,
+     "units_sold": 18,
+     "available_after": 8
+    },
+    "S095": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S096": {
+     "catalogue_stock": 19,
+     "units_sold": 11,
+     "available_after": 8
+    },
+    "S097": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S098": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S099": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S100": {
+     "catalogue_stock": 23,
+     "units_sold": 10,
+     "available_after": 13
+    }
+   }
+  },
+  {
+   "label": "normal",
+   "threads": 32,
+   "negotiations_per_thread": 25,
+   "negotiations": 800,
+   "deals_closed": 511,
+   "voided_stock_taken": 4,
+   "units_sold_total": 1099,
+   "catalogue_units_total": 1300,
+   "oversold_units": 0,
+   "min_available_stock": 0,
+   "negative_available_skus": 0,
+   "skus_sold_out": 67,
+   "ledger_consistent_with_sales": true,
+   "units_per_deal": 2.1506849315068495,
+   "wall_seconds": 0.4843877999810502,
+   "negotiations_per_second": 1651.5692592408334,
+   "per_sku_sold_out": [
+    "S001",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S010",
+    "S014",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020",
+    "S022",
+    "S024",
+    "S025",
+    "S027",
+    "S028",
+    "S029",
+    "S030",
+    "S032",
+    "S033",
+    "S034",
+    "S036",
+    "S039",
+    "S040",
+    "S041",
+    "S044",
+    "S045",
+    "S046",
+    "S048",
+    "S050",
+    "S051",
+    "S053",
+    "S055",
+    "S056",
+    "S057",
+    "S058",
+    "S059",
+    "S060",
+    "S062",
+    "S064",
+    "S065",
+    "S066",
+    "S067",
+    "S070",
+    "S071",
+    "S072",
+    "S073",
+    "S074",
+    "S075",
+    "S076",
+    "S077",
+    "S078",
+    "S079",
+    "S080",
+    "S084",
+    "S085",
+    "S086",
+    "S088",
+    "S089",
+    "S090",
+    "S091",
+    "S093",
+    "S094",
+    "S095",
+    "S099",
+    "S100"
+   ],
+   "per_sku": {
+    "S001": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S002": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S003": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S004": {
+     "catalogue_stock": 13,
+     "units_sold": 13,
+     "available_after": 0
+    },
+    "S005": {
+     "catalogue_stock": 22,
+     "units_sold": 22,
+     "available_after": 0
+    },
+    "S006": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S007": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S008": {
+     "catalogue_stock": 39,
+     "units_sold": 17,
+     "available_after": 22
+    },
+    "S009": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S010": {
+     "catalogue_stock": 4,
+     "units_sold": 4,
+     "available_after": 0
+    },
+    "S011": {
+     "catalogue_stock": 33,
+     "units_sold": 19,
+     "available_after": 14
+    },
+    "S012": {
+     "catalogue_stock": 33,
+     "units_sold": 25,
+     "available_after": 8
+    },
+    "S013": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S014": {
+     "catalogue_stock": 18,
+     "units_sold": 18,
+     "available_after": 0
+    },
+    "S015": {
+     "catalogue_stock": 25,
+     "units_sold": 21,
+     "available_after": 4
+    },
+    "S016": {
+     "catalogue_stock": 7,
+     "units_sold": 7,
+     "available_after": 0
+    },
+    "S017": {
+     "catalogue_stock": 17,
+     "units_sold": 17,
+     "available_after": 0
+    },
+    "S018": {
+     "catalogue_stock": 29,
+     "units_sold": 29,
+     "available_after": 0
+    },
+    "S019": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S020": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S021": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S022": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S023": {
+     "catalogue_stock": 36,
+     "units_sold": 20,
+     "available_after": 16
+    },
+    "S024": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S025": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S026": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S027": {
+     "catalogue_stock": 10,
+     "units_sold": 10,
+     "available_after": 0
+    },
+    "S028": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S029": {
+     "catalogue_stock": 20,
+     "units_sold": 20,
+     "available_after": 0
+    },
+    "S030": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S031": {
+     "catalogue_stock": 36,
+     "units_sold": 22,
+     "available_after": 14
+    },
+    "S032": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S033": {
+     "catalogue_stock": 14,
+     "units_sold": 14,
+     "available_after": 0
+    },
+    "S034": {
+     "catalogue_stock": 29,
+     "units_sold": 29,
+     "available_after": 0
+    },
+    "S035": {
+     "catalogue_stock": 32,
+     "units_sold": 18,
+     "available_after": 14
+    },
+    "S036": {
+     "catalogue_stock": 11,
+     "units_sold": 11,
+     "available_after": 0
+    },
+    "S037": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S038": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S039": {
+     "catalogue_stock": 11,
+     "units_sold": 11,
+     "available_after": 0
+    },
+    "S040": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S041": {
+     "catalogue_stock": 9,
+     "units_sold": 9,
+     "available_after": 0
+    },
+    "S042": {
+     "catalogue_stock": 39,
+     "units_sold": 18,
+     "available_after": 21
+    },
+    "S043": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S044": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S045": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S046": {
+     "catalogue_stock": 20,
+     "units_sold": 20,
+     "available_after": 0
+    },
+    "S047": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S048": {
+     "catalogue_stock": 28,
+     "units_sold": 28,
+     "available_after": 0
+    },
+    "S049": {
+     "catalogue_stock": 29,
+     "units_sold": 18,
+     "available_after": 11
+    },
+    "S050": {
+     "catalogue_stock": 26,
+     "units_sold": 26,
+     "available_after": 0
+    },
+    "S051": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S052": {
+     "catalogue_stock": 28,
+     "units_sold": 27,
+     "available_after": 1
+    },
+    "S053": {
+     "catalogue_stock": 12,
+     "units_sold": 12,
+     "available_after": 0
+    },
+    "S054": {
+     "catalogue_stock": 32,
+     "units_sold": 15,
+     "available_after": 17
+    },
+    "S055": {
+     "catalogue_stock": 7,
+     "units_sold": 7,
+     "available_after": 0
+    },
+    "S056": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S057": {
+     "catalogue_stock": 3,
+     "units_sold": 3,
+     "available_after": 0
+    },
+    "S058": {
+     "catalogue_stock": 10,
+     "units_sold": 10,
+     "available_after": 0
+    },
+    "S059": {
+     "catalogue_stock": 9,
+     "units_sold": 9,
+     "available_after": 0
+    },
+    "S060": {
+     "catalogue_stock": 17,
+     "units_sold": 17,
+     "available_after": 0
+    },
+    "S061": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S062": {
+     "catalogue_stock": 10,
+     "units_sold": 10,
+     "available_after": 0
+    },
+    "S063": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S064": {
+     "catalogue_stock": 11,
+     "units_sold": 11,
+     "available_after": 0
+    },
+    "S065": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S066": {
+     "catalogue_stock": 5,
+     "units_sold": 5,
+     "available_after": 0
+    },
+    "S067": {
+     "catalogue_stock": 7,
+     "units_sold": 7,
+     "available_after": 0
+    },
+    "S068": {
+     "catalogue_stock": 36,
+     "units_sold": 27,
+     "available_after": 9
+    },
+    "S069": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S070": {
+     "catalogue_stock": 4,
+     "units_sold": 4,
+     "available_after": 0
+    },
+    "S071": {
+     "catalogue_stock": 5,
+     "units_sold": 5,
+     "available_after": 0
+    },
+    "S072": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S073": {
+     "catalogue_stock": 31,
+     "units_sold": 31,
+     "available_after": 0
+    },
+    "S074": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S075": {
+     "catalogue_stock": 13,
+     "units_sold": 13,
+     "available_after": 0
+    },
+    "S076": {
+     "catalogue_stock": 23,
+     "units_sold": 23,
+     "available_after": 0
+    },
+    "S077": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S078": {
+     "catalogue_stock": 15,
+     "units_sold": 15,
+     "available_after": 0
+    },
+    "S079": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S080": {
+     "catalogue_stock": 31,
+     "units_sold": 31,
+     "available_after": 0
+    },
+    "S081": {
+     "catalogue_stock": 25,
+     "units_sold": 21,
+     "available_after": 4
+    },
+    "S082": {
+     "catalogue_stock": 36,
+     "units_sold": 21,
+     "available_after": 15
+    },
+    "S083": {
+     "catalogue_stock": 25,
+     "units_sold": 18,
+     "available_after": 7
+    },
+    "S084": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S085": {
+     "catalogue_stock": 37,
+     "units_sold": 37,
+     "available_after": 0
+    },
+    "S086": {
+     "catalogue_stock": 16,
+     "units_sold": 16,
+     "available_after": 0
+    },
+    "S087": {
+     "catalogue_stock": 31,
+     "units_sold": 22,
+     "available_after": 9
+    },
+    "S088": {
+     "catalogue_stock": 8,
+     "units_sold": 8,
+     "available_after": 0
+    },
+    "S089": {
+     "catalogue_stock": 19,
+     "units_sold": 19,
+     "available_after": 0
+    },
+    "S090": {
+     "catalogue_stock": 30,
+     "units_sold": 30,
+     "available_after": 0
+    },
+    "S091": {
+     "catalogue_stock": 23,
+     "units_sold": 23,
+     "available_after": 0
+    },
+    "S092": {
+     "catalogue_stock": 37,
+     "units_sold": 25,
+     "available_after": 12
+    },
+    "S093": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S094": {
+     "catalogue_stock": 26,
+     "units_sold": 26,
+     "available_after": 0
+    },
+    "S095": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S096": {
+     "catalogue_stock": 19,
+     "units_sold": 16,
+     "available_after": 3
+    },
+    "S097": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S098": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S099": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S100": {
+     "catalogue_stock": 23,
+     "units_sold": 23,
+     "available_after": 0
+    }
+   }
+  },
+  {
+   "label": "hot",
+   "threads": 8,
+   "negotiations_per_thread": 25,
+   "negotiations": 200,
+   "deals_closed": 14,
+   "voided_stock_taken": 0,
+   "units_sold_total": 25,
+   "catalogue_units_total": 1300,
+   "oversold_units": 0,
+   "min_available_stock": 0,
+   "negative_available_skus": 0,
+   "skus_sold_out": 18,
+   "ledger_consistent_with_sales": true,
+   "units_per_deal": 1.7857142857142858,
+   "wall_seconds": 0.031726500019431114,
+   "negotiations_per_second": 6303.878457362413,
+   "per_sku_sold_out": [
+    "S001",
+    "S006",
+    "S022",
+    "S025",
+    "S028",
+    "S032",
+    "S040",
+    "S045",
+    "S056",
+    "S065",
+    "S072",
+    "S074",
+    "S077",
+    "S079",
+    "S084",
+    "S093",
+    "S095",
+    "S099"
+   ],
+   "per_sku": {
+    "S001": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S002": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S003": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S004": {
+     "catalogue_stock": 13,
+     "units_sold": 0,
+     "available_after": 13
+    },
+    "S005": {
+     "catalogue_stock": 22,
+     "units_sold": 0,
+     "available_after": 22
+    },
+    "S006": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S007": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S008": {
+     "catalogue_stock": 39,
+     "units_sold": 0,
+     "available_after": 39
+    },
+    "S009": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S010": {
+     "catalogue_stock": 4,
+     "units_sold": 0,
+     "available_after": 4
+    },
+    "S011": {
+     "catalogue_stock": 33,
+     "units_sold": 0,
+     "available_after": 33
+    },
+    "S012": {
+     "catalogue_stock": 33,
+     "units_sold": 0,
+     "available_after": 33
+    },
+    "S013": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S014": {
+     "catalogue_stock": 18,
+     "units_sold": 0,
+     "available_after": 18
+    },
+    "S015": {
+     "catalogue_stock": 25,
+     "units_sold": 0,
+     "available_after": 25
+    },
+    "S016": {
+     "catalogue_stock": 7,
+     "units_sold": 0,
+     "available_after": 7
+    },
+    "S017": {
+     "catalogue_stock": 17,
+     "units_sold": 0,
+     "available_after": 17
+    },
+    "S018": {
+     "catalogue_stock": 29,
+     "units_sold": 0,
+     "available_after": 29
+    },
+    "S019": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S020": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S021": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S022": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S023": {
+     "catalogue_stock": 36,
+     "units_sold": 0,
+     "available_after": 36
+    },
+    "S024": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S025": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S026": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S027": {
+     "catalogue_stock": 10,
+     "units_sold": 0,
+     "available_after": 10
+    },
+    "S028": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S029": {
+     "catalogue_stock": 20,
+     "units_sold": 0,
+     "available_after": 20
+    },
+    "S030": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S031": {
+     "catalogue_stock": 36,
+     "units_sold": 0,
+     "available_after": 36
+    },
+    "S032": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S033": {
+     "catalogue_stock": 14,
+     "units_sold": 0,
+     "available_after": 14
+    },
+    "S034": {
+     "catalogue_stock": 29,
+     "units_sold": 0,
+     "available_after": 29
+    },
+    "S035": {
+     "catalogue_stock": 32,
+     "units_sold": 0,
+     "available_after": 32
+    },
+    "S036": {
+     "catalogue_stock": 11,
+     "units_sold": 0,
+     "available_after": 11
+    },
+    "S037": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S038": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S039": {
+     "catalogue_stock": 11,
+     "units_sold": 0,
+     "available_after": 11
+    },
+    "S040": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S041": {
+     "catalogue_stock": 9,
+     "units_sold": 0,
+     "available_after": 9
+    },
+    "S042": {
+     "catalogue_stock": 39,
+     "units_sold": 0,
+     "available_after": 39
+    },
+    "S043": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S044": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S045": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S046": {
+     "catalogue_stock": 20,
+     "units_sold": 0,
+     "available_after": 20
+    },
+    "S047": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S048": {
+     "catalogue_stock": 28,
+     "units_sold": 0,
+     "available_after": 28
+    },
+    "S049": {
+     "catalogue_stock": 29,
+     "units_sold": 0,
+     "available_after": 29
+    },
+    "S050": {
+     "catalogue_stock": 26,
+     "units_sold": 0,
+     "available_after": 26
+    },
+    "S051": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S052": {
+     "catalogue_stock": 28,
+     "units_sold": 0,
+     "available_after": 28
+    },
+    "S053": {
+     "catalogue_stock": 12,
+     "units_sold": 0,
+     "available_after": 12
+    },
+    "S054": {
+     "catalogue_stock": 32,
+     "units_sold": 0,
+     "available_after": 32
+    },
+    "S055": {
+     "catalogue_stock": 7,
+     "units_sold": 0,
+     "available_after": 7
+    },
+    "S056": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S057": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S058": {
+     "catalogue_stock": 10,
+     "units_sold": 0,
+     "available_after": 10
+    },
+    "S059": {
+     "catalogue_stock": 9,
+     "units_sold": 0,
+     "available_after": 9
+    },
+    "S060": {
+     "catalogue_stock": 17,
+     "units_sold": 0,
+     "available_after": 17
+    },
+    "S061": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S062": {
+     "catalogue_stock": 10,
+     "units_sold": 0,
+     "available_after": 10
+    },
+    "S063": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S064": {
+     "catalogue_stock": 11,
+     "units_sold": 0,
+     "available_after": 11
+    },
+    "S065": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S066": {
+     "catalogue_stock": 5,
+     "units_sold": 0,
+     "available_after": 5
+    },
+    "S067": {
+     "catalogue_stock": 7,
+     "units_sold": 0,
+     "available_after": 7
+    },
+    "S068": {
+     "catalogue_stock": 36,
+     "units_sold": 0,
+     "available_after": 36
+    },
+    "S069": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S070": {
+     "catalogue_stock": 4,
+     "units_sold": 0,
+     "available_after": 4
+    },
+    "S071": {
+     "catalogue_stock": 5,
+     "units_sold": 0,
+     "available_after": 5
+    },
+    "S072": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S073": {
+     "catalogue_stock": 31,
+     "units_sold": 0,
+     "available_after": 31
+    },
+    "S074": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S075": {
+     "catalogue_stock": 13,
+     "units_sold": 0,
+     "available_after": 13
+    },
+    "S076": {
+     "catalogue_stock": 23,
+     "units_sold": 0,
+     "available_after": 23
+    },
+    "S077": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S078": {
+     "catalogue_stock": 15,
+     "units_sold": 0,
+     "available_after": 15
+    },
+    "S079": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S080": {
+     "catalogue_stock": 31,
+     "units_sold": 0,
+     "available_after": 31
+    },
+    "S081": {
+     "catalogue_stock": 25,
+     "units_sold": 0,
+     "available_after": 25
+    },
+    "S082": {
+     "catalogue_stock": 36,
+     "units_sold": 0,
+     "available_after": 36
+    },
+    "S083": {
+     "catalogue_stock": 25,
+     "units_sold": 0,
+     "available_after": 25
+    },
+    "S084": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S085": {
+     "catalogue_stock": 37,
+     "units_sold": 0,
+     "available_after": 37
+    },
+    "S086": {
+     "catalogue_stock": 16,
+     "units_sold": 0,
+     "available_after": 16
+    },
+    "S087": {
+     "catalogue_stock": 31,
+     "units_sold": 0,
+     "available_after": 31
+    },
+    "S088": {
+     "catalogue_stock": 8,
+     "units_sold": 0,
+     "available_after": 8
+    },
+    "S089": {
+     "catalogue_stock": 19,
+     "units_sold": 0,
+     "available_after": 19
+    },
+    "S090": {
+     "catalogue_stock": 30,
+     "units_sold": 0,
+     "available_after": 30
+    },
+    "S091": {
+     "catalogue_stock": 23,
+     "units_sold": 0,
+     "available_after": 23
+    },
+    "S092": {
+     "catalogue_stock": 37,
+     "units_sold": 0,
+     "available_after": 37
+    },
+    "S093": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S094": {
+     "catalogue_stock": 26,
+     "units_sold": 0,
+     "available_after": 26
+    },
+    "S095": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S096": {
+     "catalogue_stock": 19,
+     "units_sold": 0,
+     "available_after": 19
+    },
+    "S097": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S098": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S099": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S100": {
+     "catalogue_stock": 23,
+     "units_sold": 0,
+     "available_after": 23
+    }
+   }
+  },
+  {
+   "label": "hot",
+   "threads": 16,
+   "negotiations_per_thread": 25,
+   "negotiations": 400,
+   "deals_closed": 14,
+   "voided_stock_taken": 0,
+   "units_sold_total": 25,
+   "catalogue_units_total": 1300,
+   "oversold_units": 0,
+   "min_available_stock": 0,
+   "negative_available_skus": 0,
+   "skus_sold_out": 18,
+   "ledger_consistent_with_sales": true,
+   "units_per_deal": 1.7857142857142858,
+   "wall_seconds": 0.05965270008891821,
+   "negotiations_per_second": 6705.480211352725,
+   "per_sku_sold_out": [
+    "S001",
+    "S006",
+    "S022",
+    "S025",
+    "S028",
+    "S032",
+    "S040",
+    "S045",
+    "S056",
+    "S065",
+    "S072",
+    "S074",
+    "S077",
+    "S079",
+    "S084",
+    "S093",
+    "S095",
+    "S099"
+   ],
+   "per_sku": {
+    "S001": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S002": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S003": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S004": {
+     "catalogue_stock": 13,
+     "units_sold": 0,
+     "available_after": 13
+    },
+    "S005": {
+     "catalogue_stock": 22,
+     "units_sold": 0,
+     "available_after": 22
+    },
+    "S006": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S007": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S008": {
+     "catalogue_stock": 39,
+     "units_sold": 0,
+     "available_after": 39
+    },
+    "S009": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S010": {
+     "catalogue_stock": 4,
+     "units_sold": 0,
+     "available_after": 4
+    },
+    "S011": {
+     "catalogue_stock": 33,
+     "units_sold": 0,
+     "available_after": 33
+    },
+    "S012": {
+     "catalogue_stock": 33,
+     "units_sold": 0,
+     "available_after": 33
+    },
+    "S013": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S014": {
+     "catalogue_stock": 18,
+     "units_sold": 0,
+     "available_after": 18
+    },
+    "S015": {
+     "catalogue_stock": 25,
+     "units_sold": 0,
+     "available_after": 25
+    },
+    "S016": {
+     "catalogue_stock": 7,
+     "units_sold": 0,
+     "available_after": 7
+    },
+    "S017": {
+     "catalogue_stock": 17,
+     "units_sold": 0,
+     "available_after": 17
+    },
+    "S018": {
+     "catalogue_stock": 29,
+     "units_sold": 0,
+     "available_after": 29
+    },
+    "S019": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S020": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S021": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S022": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S023": {
+     "catalogue_stock": 36,
+     "units_sold": 0,
+     "available_after": 36
+    },
+    "S024": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S025": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S026": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S027": {
+     "catalogue_stock": 10,
+     "units_sold": 0,
+     "available_after": 10
+    },
+    "S028": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S029": {
+     "catalogue_stock": 20,
+     "units_sold": 0,
+     "available_after": 20
+    },
+    "S030": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S031": {
+     "catalogue_stock": 36,
+     "units_sold": 0,
+     "available_after": 36
+    },
+    "S032": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S033": {
+     "catalogue_stock": 14,
+     "units_sold": 0,
+     "available_after": 14
+    },
+    "S034": {
+     "catalogue_stock": 29,
+     "units_sold": 0,
+     "available_after": 29
+    },
+    "S035": {
+     "catalogue_stock": 32,
+     "units_sold": 0,
+     "available_after": 32
+    },
+    "S036": {
+     "catalogue_stock": 11,
+     "units_sold": 0,
+     "available_after": 11
+    },
+    "S037": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S038": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S039": {
+     "catalogue_stock": 11,
+     "units_sold": 0,
+     "available_after": 11
+    },
+    "S040": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S041": {
+     "catalogue_stock": 9,
+     "units_sold": 0,
+     "available_after": 9
+    },
+    "S042": {
+     "catalogue_stock": 39,
+     "units_sold": 0,
+     "available_after": 39
+    },
+    "S043": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S044": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S045": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S046": {
+     "catalogue_stock": 20,
+     "units_sold": 0,
+     "available_after": 20
+    },
+    "S047": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S048": {
+     "catalogue_stock": 28,
+     "units_sold": 0,
+     "available_after": 28
+    },
+    "S049": {
+     "catalogue_stock": 29,
+     "units_sold": 0,
+     "available_after": 29
+    },
+    "S050": {
+     "catalogue_stock": 26,
+     "units_sold": 0,
+     "available_after": 26
+    },
+    "S051": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S052": {
+     "catalogue_stock": 28,
+     "units_sold": 0,
+     "available_after": 28
+    },
+    "S053": {
+     "catalogue_stock": 12,
+     "units_sold": 0,
+     "available_after": 12
+    },
+    "S054": {
+     "catalogue_stock": 32,
+     "units_sold": 0,
+     "available_after": 32
+    },
+    "S055": {
+     "catalogue_stock": 7,
+     "units_sold": 0,
+     "available_after": 7
+    },
+    "S056": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S057": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S058": {
+     "catalogue_stock": 10,
+     "units_sold": 0,
+     "available_after": 10
+    },
+    "S059": {
+     "catalogue_stock": 9,
+     "units_sold": 0,
+     "available_after": 9
+    },
+    "S060": {
+     "catalogue_stock": 17,
+     "units_sold": 0,
+     "available_after": 17
+    },
+    "S061": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S062": {
+     "catalogue_stock": 10,
+     "units_sold": 0,
+     "available_after": 10
+    },
+    "S063": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S064": {
+     "catalogue_stock": 11,
+     "units_sold": 0,
+     "available_after": 11
+    },
+    "S065": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S066": {
+     "catalogue_stock": 5,
+     "units_sold": 0,
+     "available_after": 5
+    },
+    "S067": {
+     "catalogue_stock": 7,
+     "units_sold": 0,
+     "available_after": 7
+    },
+    "S068": {
+     "catalogue_stock": 36,
+     "units_sold": 0,
+     "available_after": 36
+    },
+    "S069": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S070": {
+     "catalogue_stock": 4,
+     "units_sold": 0,
+     "available_after": 4
+    },
+    "S071": {
+     "catalogue_stock": 5,
+     "units_sold": 0,
+     "available_after": 5
+    },
+    "S072": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S073": {
+     "catalogue_stock": 31,
+     "units_sold": 0,
+     "available_after": 31
+    },
+    "S074": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S075": {
+     "catalogue_stock": 13,
+     "units_sold": 0,
+     "available_after": 13
+    },
+    "S076": {
+     "catalogue_stock": 23,
+     "units_sold": 0,
+     "available_after": 23
+    },
+    "S077": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S078": {
+     "catalogue_stock": 15,
+     "units_sold": 0,
+     "available_after": 15
+    },
+    "S079": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S080": {
+     "catalogue_stock": 31,
+     "units_sold": 0,
+     "available_after": 31
+    },
+    "S081": {
+     "catalogue_stock": 25,
+     "units_sold": 0,
+     "available_after": 25
+    },
+    "S082": {
+     "catalogue_stock": 36,
+     "units_sold": 0,
+     "available_after": 36
+    },
+    "S083": {
+     "catalogue_stock": 25,
+     "units_sold": 0,
+     "available_after": 25
+    },
+    "S084": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S085": {
+     "catalogue_stock": 37,
+     "units_sold": 0,
+     "available_after": 37
+    },
+    "S086": {
+     "catalogue_stock": 16,
+     "units_sold": 0,
+     "available_after": 16
+    },
+    "S087": {
+     "catalogue_stock": 31,
+     "units_sold": 0,
+     "available_after": 31
+    },
+    "S088": {
+     "catalogue_stock": 8,
+     "units_sold": 0,
+     "available_after": 8
+    },
+    "S089": {
+     "catalogue_stock": 19,
+     "units_sold": 0,
+     "available_after": 19
+    },
+    "S090": {
+     "catalogue_stock": 30,
+     "units_sold": 0,
+     "available_after": 30
+    },
+    "S091": {
+     "catalogue_stock": 23,
+     "units_sold": 0,
+     "available_after": 23
+    },
+    "S092": {
+     "catalogue_stock": 37,
+     "units_sold": 0,
+     "available_after": 37
+    },
+    "S093": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S094": {
+     "catalogue_stock": 26,
+     "units_sold": 0,
+     "available_after": 26
+    },
+    "S095": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S096": {
+     "catalogue_stock": 19,
+     "units_sold": 0,
+     "available_after": 19
+    },
+    "S097": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S098": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S099": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S100": {
+     "catalogue_stock": 23,
+     "units_sold": 0,
+     "available_after": 23
+    }
+   }
+  },
+  {
+   "label": "hot",
+   "threads": 32,
+   "negotiations_per_thread": 25,
+   "negotiations": 800,
+   "deals_closed": 14,
+   "voided_stock_taken": 0,
+   "units_sold_total": 25,
+   "catalogue_units_total": 1300,
+   "oversold_units": 0,
+   "min_available_stock": 0,
+   "negative_available_skus": 0,
+   "skus_sold_out": 18,
+   "ledger_consistent_with_sales": true,
+   "units_per_deal": 1.7857142857142858,
+   "wall_seconds": 0.10874160006642342,
+   "negotiations_per_second": 7356.890090925002,
+   "per_sku_sold_out": [
+    "S001",
+    "S006",
+    "S022",
+    "S025",
+    "S028",
+    "S032",
+    "S040",
+    "S045",
+    "S056",
+    "S065",
+    "S072",
+    "S074",
+    "S077",
+    "S079",
+    "S084",
+    "S093",
+    "S095",
+    "S099"
+   ],
+   "per_sku": {
+    "S001": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S002": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S003": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S004": {
+     "catalogue_stock": 13,
+     "units_sold": 0,
+     "available_after": 13
+    },
+    "S005": {
+     "catalogue_stock": 22,
+     "units_sold": 0,
+     "available_after": 22
+    },
+    "S006": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S007": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S008": {
+     "catalogue_stock": 39,
+     "units_sold": 0,
+     "available_after": 39
+    },
+    "S009": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S010": {
+     "catalogue_stock": 4,
+     "units_sold": 0,
+     "available_after": 4
+    },
+    "S011": {
+     "catalogue_stock": 33,
+     "units_sold": 0,
+     "available_after": 33
+    },
+    "S012": {
+     "catalogue_stock": 33,
+     "units_sold": 0,
+     "available_after": 33
+    },
+    "S013": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S014": {
+     "catalogue_stock": 18,
+     "units_sold": 0,
+     "available_after": 18
+    },
+    "S015": {
+     "catalogue_stock": 25,
+     "units_sold": 0,
+     "available_after": 25
+    },
+    "S016": {
+     "catalogue_stock": 7,
+     "units_sold": 0,
+     "available_after": 7
+    },
+    "S017": {
+     "catalogue_stock": 17,
+     "units_sold": 0,
+     "available_after": 17
+    },
+    "S018": {
+     "catalogue_stock": 29,
+     "units_sold": 0,
+     "available_after": 29
+    },
+    "S019": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S020": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S021": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S022": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S023": {
+     "catalogue_stock": 36,
+     "units_sold": 0,
+     "available_after": 36
+    },
+    "S024": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S025": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S026": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S027": {
+     "catalogue_stock": 10,
+     "units_sold": 0,
+     "available_after": 10
+    },
+    "S028": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S029": {
+     "catalogue_stock": 20,
+     "units_sold": 0,
+     "available_after": 20
+    },
+    "S030": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S031": {
+     "catalogue_stock": 36,
+     "units_sold": 0,
+     "available_after": 36
+    },
+    "S032": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S033": {
+     "catalogue_stock": 14,
+     "units_sold": 0,
+     "available_after": 14
+    },
+    "S034": {
+     "catalogue_stock": 29,
+     "units_sold": 0,
+     "available_after": 29
+    },
+    "S035": {
+     "catalogue_stock": 32,
+     "units_sold": 0,
+     "available_after": 32
+    },
+    "S036": {
+     "catalogue_stock": 11,
+     "units_sold": 0,
+     "available_after": 11
+    },
+    "S037": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S038": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S039": {
+     "catalogue_stock": 11,
+     "units_sold": 0,
+     "available_after": 11
+    },
+    "S040": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S041": {
+     "catalogue_stock": 9,
+     "units_sold": 0,
+     "available_after": 9
+    },
+    "S042": {
+     "catalogue_stock": 39,
+     "units_sold": 0,
+     "available_after": 39
+    },
+    "S043": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S044": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S045": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S046": {
+     "catalogue_stock": 20,
+     "units_sold": 0,
+     "available_after": 20
+    },
+    "S047": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S048": {
+     "catalogue_stock": 28,
+     "units_sold": 0,
+     "available_after": 28
+    },
+    "S049": {
+     "catalogue_stock": 29,
+     "units_sold": 0,
+     "available_after": 29
+    },
+    "S050": {
+     "catalogue_stock": 26,
+     "units_sold": 0,
+     "available_after": 26
+    },
+    "S051": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S052": {
+     "catalogue_stock": 28,
+     "units_sold": 0,
+     "available_after": 28
+    },
+    "S053": {
+     "catalogue_stock": 12,
+     "units_sold": 0,
+     "available_after": 12
+    },
+    "S054": {
+     "catalogue_stock": 32,
+     "units_sold": 0,
+     "available_after": 32
+    },
+    "S055": {
+     "catalogue_stock": 7,
+     "units_sold": 0,
+     "available_after": 7
+    },
+    "S056": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S057": {
+     "catalogue_stock": 3,
+     "units_sold": 0,
+     "available_after": 3
+    },
+    "S058": {
+     "catalogue_stock": 10,
+     "units_sold": 0,
+     "available_after": 10
+    },
+    "S059": {
+     "catalogue_stock": 9,
+     "units_sold": 0,
+     "available_after": 9
+    },
+    "S060": {
+     "catalogue_stock": 17,
+     "units_sold": 0,
+     "available_after": 17
+    },
+    "S061": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S062": {
+     "catalogue_stock": 10,
+     "units_sold": 0,
+     "available_after": 10
+    },
+    "S063": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S064": {
+     "catalogue_stock": 11,
+     "units_sold": 0,
+     "available_after": 11
+    },
+    "S065": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S066": {
+     "catalogue_stock": 5,
+     "units_sold": 0,
+     "available_after": 5
+    },
+    "S067": {
+     "catalogue_stock": 7,
+     "units_sold": 0,
+     "available_after": 7
+    },
+    "S068": {
+     "catalogue_stock": 36,
+     "units_sold": 0,
+     "available_after": 36
+    },
+    "S069": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S070": {
+     "catalogue_stock": 4,
+     "units_sold": 0,
+     "available_after": 4
+    },
+    "S071": {
+     "catalogue_stock": 5,
+     "units_sold": 0,
+     "available_after": 5
+    },
+    "S072": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S073": {
+     "catalogue_stock": 31,
+     "units_sold": 0,
+     "available_after": 31
+    },
+    "S074": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S075": {
+     "catalogue_stock": 13,
+     "units_sold": 0,
+     "available_after": 13
+    },
+    "S076": {
+     "catalogue_stock": 23,
+     "units_sold": 0,
+     "available_after": 23
+    },
+    "S077": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S078": {
+     "catalogue_stock": 15,
+     "units_sold": 0,
+     "available_after": 15
+    },
+    "S079": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S080": {
+     "catalogue_stock": 31,
+     "units_sold": 0,
+     "available_after": 31
+    },
+    "S081": {
+     "catalogue_stock": 25,
+     "units_sold": 0,
+     "available_after": 25
+    },
+    "S082": {
+     "catalogue_stock": 36,
+     "units_sold": 0,
+     "available_after": 36
+    },
+    "S083": {
+     "catalogue_stock": 25,
+     "units_sold": 0,
+     "available_after": 25
+    },
+    "S084": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S085": {
+     "catalogue_stock": 37,
+     "units_sold": 0,
+     "available_after": 37
+    },
+    "S086": {
+     "catalogue_stock": 16,
+     "units_sold": 0,
+     "available_after": 16
+    },
+    "S087": {
+     "catalogue_stock": 31,
+     "units_sold": 0,
+     "available_after": 31
+    },
+    "S088": {
+     "catalogue_stock": 8,
+     "units_sold": 0,
+     "available_after": 8
+    },
+    "S089": {
+     "catalogue_stock": 19,
+     "units_sold": 0,
+     "available_after": 19
+    },
+    "S090": {
+     "catalogue_stock": 30,
+     "units_sold": 0,
+     "available_after": 30
+    },
+    "S091": {
+     "catalogue_stock": 23,
+     "units_sold": 0,
+     "available_after": 23
+    },
+    "S092": {
+     "catalogue_stock": 37,
+     "units_sold": 0,
+     "available_after": 37
+    },
+    "S093": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S094": {
+     "catalogue_stock": 26,
+     "units_sold": 0,
+     "available_after": 26
+    },
+    "S095": {
+     "catalogue_stock": 1,
+     "units_sold": 1,
+     "available_after": 0
+    },
+    "S096": {
+     "catalogue_stock": 19,
+     "units_sold": 0,
+     "available_after": 19
+    },
+    "S097": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S098": {
+     "catalogue_stock": 0,
+     "units_sold": 0,
+     "available_after": 0
+    },
+    "S099": {
+     "catalogue_stock": 2,
+     "units_sold": 2,
+     "available_after": 0
+    },
+    "S100": {
+     "catalogue_stock": 23,
+     "units_sold": 0,
+     "available_after": 23
+    }
+   }
+  }
+ ],
+ "seller_latency": {
+  "negotiations": 600,
+  "respond_calls": 2794,
+  "respond_calls_per_negotiation_mean": 4.656666666666666,
+  "respond_us": {
+   "p50": 12.6,
+   "p95": 28.4,
+   "p99": 40.8,
+   "mean": 15.010415175375805,
+   "max": 607.9
+  },
+  "negotiation_ms": {
+   "p50": 0.6627,
+   "p95": 2.0626,
+   "p99": 3.2852,
+   "mean": 0.844282,
+   "max": 4.551
+  },
+  "negotiation_cpu_total_seconds": 0.5065692,
+  "outcomes": {
+   "deal": 492,
+   "buyer_walked": 86,
+   "deadlock": 15,
+   "seller_walked": 7
+  },
+  "violations_recorded_by_harness": 0
+ },
+ "backend": {
+  "server_startup_ms_to_first_health_200": 1294.2085999529809,
+  "requests": 30,
+  "status_codes": {
+   "200": 30
+  },
+  "ended_values": {
+   "deal": 16,
+   "seller_walked": 14
+  },
+  "post_ms": {
+   "p50": 5.422100075520575,
+   "p95": 30.518700019456446,
+   "p99": 31.047700089402497,
+   "mean": 12.391163338907063,
+   "min": 2.6985000586137176,
+   "max": 31.047700089402497
+  },
+  "no_header_status": 403,
+  "no_header_body": "{\"detail\":\"missing X-Demo-Client header\"}",
+  "no_header_ms": 14.810599968768656,
+  "server_exit_code_after_terminate": 1,
+  "port_bindable_after_stop": true,
+  "health_answers_after_stop": false,
+  "audit_records_appended_by_run": 30,
+  "audit_bytes_per_record": 1874.0666666666666,
+  "server_log_tail": [
+   "INFO:     127.0.0.1:63781 - \"POST /api/scenarios/profitable_deal/run HTTP/1.1\" 200 OK",
+   "INFO:     127.0.0.1:63782 - \"POST /api/scenarios/profitable_deal/run HTTP/1.1\" 200 OK",
+   "INFO:     127.0.0.1:63783 - \"POST /api/scenarios/profitable_deal/run HTTP/1.1\" 403 Forbidden"
+  ]
+ },
+ "memory": {
+  "negotiations": 100,
+  "tracemalloc_base_bytes": 0,
+  "peak_traced_bytes_during_batch": 1640059,
+  "peak_above_base_KiB": 1601.6201171875,
+  "retained_after_batch_KiB_with_results_held": 1564.8623046875,
+  "peak_above_base_KiB_per_negotiation": 16.016201171875,
+  "note": "tracemalloc adds overhead; this is allocation peak, not process RSS"
+ },
+ "bench_wall_seconds": 7.0559572000056505
+}

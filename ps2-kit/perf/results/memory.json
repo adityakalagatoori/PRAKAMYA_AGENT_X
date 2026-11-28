@@ -1,0 +1,19 @@
+{
+ "batch_n20": {
+  "peak_KiB_over_baseline": 442.646484375,
+  "retained_KiB_after_return": 368.7373046875
+ },
+ "scenario_single": {
+  "peak_KiB_over_baseline": 52.1015625,
+  "retained_KiB_after_return": 14.775390625
+ },
+ "audit_growth": {
+  "runs": 1000,
+  "retained_MB_total": 16.789694786071777,
+  "retained_MB_per_1000_runs": 16.789694786071777,
+  "jsonl_MB_per_1000_runs": 4.985770225524902,
+  "peak_MB_during_loop": 16.86708927154541
+ },
+ "process_rss_MB_after_1000_runs": 62.80078125,
+ "note": "retained = tracemalloc current minus baseline; audit held in AUDIT list (no eviction)."
+}

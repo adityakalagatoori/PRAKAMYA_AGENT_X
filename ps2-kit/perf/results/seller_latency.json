@@ -1,0 +1,19 @@
+{
+ "negotiations": 2100,
+ "deals": 1540,
+ "respond_calls": 14182,
+ "respond_us": {
+  "mean": 15.009899515403294,
+  "p50": 11.70008908957243,
+  "p95": 31.000003218650818,
+  "p99": 61.700004152953625,
+  "max": 1265.7999759539962
+ },
+ "negotiation_ms_harness": {
+  "mean": 1.3862146652259288,
+  "p50": 1.2560999020934105,
+  "p95": 3.5105999559164047,
+  "max": 15.260800020769238
+ },
+ "note": "respond() time only in respond_us; negotiation_ms_harness includes harness checks and buyer bot."
+}
