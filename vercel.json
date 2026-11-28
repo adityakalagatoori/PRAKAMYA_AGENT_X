@@ -1,0 +1,11 @@
+{
+  "framework": null,
+  "buildCommand": "cd ps2-kit/frontend && npm ci && npm run build",
+  "outputDirectory": "ps2-kit/frontend/dist",
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{ps2-kit/*.{py,json,csv},ps2-kit/bench/**,ps2-kit/redteam/**,docs/EVALUATION_NOTES.md}"
+    }
+  },
+  "rewrites": [{ "source": "/api/(.*)", "destination": "/api/index" }]
+}

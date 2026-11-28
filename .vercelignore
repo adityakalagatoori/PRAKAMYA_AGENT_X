@@ -1,0 +1,16 @@
+# Upload only what the website needs.
+/*
+!/api
+!/ps2-kit
+!/docs
+!/vercel.json
+!/requirements.txt
+docs/*
+!docs/EVALUATION_NOTES.md
+ps2-kit/frontend/node_modules
+ps2-kit/frontend/dist
+ps2-kit/outputs
+**/__pycache__
+**/.env*
+**/*.key
+**/*.log

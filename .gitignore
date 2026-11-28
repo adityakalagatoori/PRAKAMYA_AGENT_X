@@ -31,3 +31,5 @@ ps2-kit/bench/results/eval_smoke*
 reset_video_demo.ps1
 run_video_demo.ps1
 
+.vercel
+.env*

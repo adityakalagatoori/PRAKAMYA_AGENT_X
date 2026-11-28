@@ -3,7 +3,7 @@ import { ControlCentre, LiveRoom, BuyerLab, PolicyPage, AuditPage } from "./page
 import { ResultsPage } from "./results";
 import { PlayPage } from "./play";
 import { JourneyPage } from "./journey";
-import { LABEL } from "./api";
+import { LABEL, LOCAL } from "./api";
 
 type Page = "control" | "room" | "lab" | "policy" | "audit" | "results" | "play" | "journey";
 
@@ -53,7 +53,7 @@ export default function App() {
         </div>
       </header>
       <div className="border-b border-amber-900/40 bg-amber-950/30 px-6 py-2 text-xs text-amber-200">
-        <div className="mx-auto max-w-7xl">{BANNER[page] ?? `${LABEL} No API keys are used.`} Nothing leaves this machine.</div>
+        <div className="mx-auto max-w-7xl">{BANNER[page] ?? `${LABEL} No API keys are used.`} {LOCAL ? "Nothing leaves this machine." : "Online demo: records reset from time to time."}</div>
       </div>
       <main className="mx-auto max-w-7xl px-6 py-8">
         {page === "control" && <ControlCentre />}

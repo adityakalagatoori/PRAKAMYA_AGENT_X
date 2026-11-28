@@ -26,7 +26,8 @@ from harness import floor_price, run_negotiation
 from my_seller import Seller
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUTPUTS = os.path.join(HERE, "outputs")
+# A hosted (serverless) copy can only write to the temporary folder.
+OUTPUTS = "/tmp/outputs" if os.environ.get("VERCEL") else os.path.join(HERE, "outputs")
 os.makedirs(OUTPUTS, exist_ok=True)
 
 MODE = {

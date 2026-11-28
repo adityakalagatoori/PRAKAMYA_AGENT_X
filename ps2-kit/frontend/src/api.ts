@@ -6,7 +6,10 @@ export async function api<T = any>(path: string, init?: RequestInit): Promise<T>
   return res.json() as Promise<T>;
 }
 
-export const LABEL = "Locally simulated buyer. Not an external model. Local evidence verifier, not TraceWare.";
+export const LOCAL = ["localhost", "127.0.0.1"].includes(window.location.hostname);
+export const LABEL = LOCAL
+  ? "Locally simulated buyer. Not an external model. Local evidence verifier, not TraceWare."
+  : "Simulated buyer. Not an external AI model.";
 
 // A short message for people; the raw status stays visible for debugging.
 export function friendlyError(e: unknown): string {
