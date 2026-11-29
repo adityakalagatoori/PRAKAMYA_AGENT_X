@@ -2,38 +2,32 @@
 
 **Team Prakamya · AgentX Challenge 2, Selling to Machines**
 
-Code repository: [github.com/adityakalagatoori/PRAKAMYA_AGENT_X](https://github.com/adityakalagatoori/PRAKAMYA_AGENT_X)
+**Try it live:** [vanik-prakamya.vercel.app](https://vanik-prakamya.vercel.app) · **Code:** [github.com/adityakalagatoori/PRAKAMYA_AGENT_X](https://github.com/adityakalagatoori/PRAKAMYA_AGENT_X)
 
 ## Impact
 
-Shoppers are starting to send AI agents to buy for them. A seller agent must close profitable deals while a buying machine pushes it with fake quotes and injected instructions. Vanik lets a store negotiate automatically inside its own rules.
+AI agents are starting to shop for people, and they never tire of haggling. Vanik lets any store negotiate with them automatically: closing profitable deals while never breaking its own rules.
 
-## What it does
+## Innovation: a seller that cannot be sweet-talked
 
-- Multi-round offers and counter-offers on items and bundles; closes or walks away within 10 rounds.
-- Never below minimum margin, above maximum discount, or out of stock.
-- States only facts supported by store data.
-- Agent card included: what it can and cannot negotiate.
-
-## Innovation
-
-- **Words cannot move the price.** Only product, quantity and price numbers are read, so injected instructions have nothing to act on.
-- **A floor on every line**, so bundles cannot hide a loss.
+- **Injection-proof pricing by design.** Only product, quantity and price numbers are read. Fake quotes, fake managers and "ignore your rules" have nothing to act on.
+- **A floor on every line**, so no bundle can hide a loss.
 - **It follows the buyer** when products or quantities change mid-deal.
-- **It accepts a stalled buyer** at any compliant price, avoiding deadlocks.
+- **It rescues stalled deals** by accepting a compliant offer when the buyer stops moving.
+- **Replayable:** same input, same answer, so every decision can be checked.
+- **Honest by construction:** states only facts from store data.
 
 ## Build summary
 
-A deterministic Python seller concedes from list price toward floor, then accepts, offers or walks away. The demo adds FastAPI and React: live negotiation, "try to beat it", results and a stock ledger. Separate, tested tools provide a price gate and a tamper-evident decision log with its own verifier.
+A deterministic Python seller steps from list price toward floor over up to 10 rounds, then accepts, offers or walks away. A FastAPI and React console adds live negotiation, "try to beat it", results and a stock ledger. Separate, tested tools provide a price gate and a tamper-evident decision log. Agent card included.
 
-## Our own evaluation
+## Tested hard
 
-- Built AI buyer bots on local Qwen models, including an attacker and held-back styles.
-- Compared seller versions on identical buyer messages to remove AI randomness.
+- AI buyer bots on local Qwen models, including an attacker and held-back styles.
+- Versions compared on identical buyer messages, removing AI randomness.
 - 658 automated tests; 7 randomised rule properties pass; checks caught 23 of 25 planted bugs.
-- Text audit: 9,300 negotiations, no false statements.
-- Fairness: 100 buyer pairs, identical first offers.
-- Stock stress test: 800 negotiations, 32 threads, no overselling.
+- 9,300 negotiations audited: no false statements. 100 buyer pairs: identical first offers.
+- 800 negotiations on 32 threads: nothing oversold.
 
 ## Results
 
@@ -50,12 +44,21 @@ A deterministic Python seller concedes from list price toward floor, then accept
 
 Vanik scored higher in every score comparison above.
 
-- **Manipulator resistance:** zero policy or truth violations against our AI attacker (40), and in over 700 AI negotiations overall.
-- **Changing baskets** (600 negotiations each, scripted): deals closed in 82% (fewer units), 81% (greeting first), 77% (item dropped) and 74% (product switched).
+- **Zero policy or truth violations** against our AI attacker (40), and in over 700 AI negotiations.
+- **Changing baskets** (600 each, scripted): deals closed in 82% (fewer units), 81% (greeting first), 77% (item dropped), 74% (product switched).
 
-## Cost estimate
+## Feasibility, cost and scale
 
-No language model runs in the seller: no token fees. Decisions take under 0.1 ms (99th percentile, laptop). Assuming a ₹2,000-a-month server handles 100,000 negotiations monthly, each costs about **₹0.02**.
+- **About ₹0.02 per negotiation**, estimated for a ₹2,000-a-month server handling 100,000 monthly.
+- **No language model in the seller:** no token fees, no GPU.
+- **Under 0.1 ms per decision** (99th percentile, laptop).
+- **Prototype online today.**
+
+**Implementation plan:**
+
+- Load a store's catalogue and policy files.
+- Connect buyer agents through one API around the seller's message handler.
+- Move stock to a shared database, then run many copies side by side.
 
 ## Architecture
 
