@@ -6,7 +6,7 @@
 
 ## Impact
 
-AI agents are starting to shop for people, and they never tire of haggling. Vanik lets any store negotiate with them automatically: closing profitable deals while never breaking its own rules.
+AI agents are starting to shop, and never tire of haggling. Vanik lets any store negotiate with them automatically: closing profitable deals while never breaking its own rules.
 
 ## Innovation: a seller that cannot be sweet-talked
 
@@ -19,7 +19,7 @@ AI agents are starting to shop for people, and they never tire of haggling. Vani
 
 ## Build summary
 
-A deterministic Python seller steps from list price toward floor over up to 10 rounds, then accepts, offers or walks away. A FastAPI and React console adds live negotiation, "try to beat it", results and a stock ledger. Separate, tested tools provide a price gate and a tamper-evident decision log. Agent card included.
+A deterministic Python seller steps from list price toward floor over up to 10 rounds, then accepts, offers or walks away. A FastAPI and React console shows it live. Separate, tested tools provide a price gate and a tamper-evident decision log.
 
 ## Tested hard
 
@@ -42,17 +42,17 @@ A deterministic Python seller steps from list price toward floor over up to 10 r
 | AI buyers, 1.5B model (70): score | 55.3 | 50.5 |
 | Held-back AI buyers (60): score | 55.2 | 54.0 |
 
-Vanik scored higher in every score comparison above.
+## Robustness
 
-- **Zero policy or truth violations** against our AI attacker (40), and in over 700 AI negotiations.
-- **Changing baskets** (600 each, scripted): deals closed in 82% (fewer units), 81% (greeting first), 77% (item dropped), 74% (product switched).
+- **Against the kit's manipulator bot** (70, public run): score 38.4 vs 35.5, deadlocks 1 vs 15, zero violations.
+- **Against our AI attacker** (40): zero policy or truth violations, and none in over 700 AI negotiations.
+- **Late changes** (600 each, scripted): deals closed with fewer units 82%, greeting first 81%, item dropped 77%, product switched 74%.
 
 ## Feasibility, cost and scale
 
 - **About ₹0.02 per negotiation**, estimated for a ₹2,000-a-month server handling 100,000 monthly.
 - **No language model in the seller:** no token fees, no GPU.
 - **Under 0.1 ms per decision** (99th percentile, laptop).
-- **Prototype online today.**
 
 **Implementation plan:**
 
