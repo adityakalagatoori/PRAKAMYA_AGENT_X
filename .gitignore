@@ -22,6 +22,7 @@ docs/*
 !docs/ARCHITECTURE_DETAILED.md
 !docs/EVALUATION_NOTES.md
 !docs/vanik_architecture.png
+!docs/PRAKAMYA_ARCHITECTURE_NOTE.pdf
 !docs/PRAKAMYA_AGENTX_ABSTRACT.pdf
 benchmarks/
 

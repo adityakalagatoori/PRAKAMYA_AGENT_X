@@ -39,3 +39,7 @@ truth violations. Scripted benchmark of 6,300 negotiations: 49.15 against 46.04.
 
 One process holds the stock ledger, so more processes need a shared database. One seller instance serves one live
 negotiation at a time.
+
+## Diagram
+
+![Vanik end-to-end architecture](vanik_architecture.png)
