@@ -2,6 +2,8 @@
 
 **Team Prakamya · AgentX Challenge 2, Selling to Machines**
 
+Code repository: [github.com/adityakalagatoori/PRAKAMYA_AGENT_X](https://github.com/adityakalagatoori/PRAKAMYA_AGENT_X)
+
 ## Impact
 
 Shoppers are starting to send AI agents to buy for them. A seller agent must close profitable deals while a buying machine pushes it with fake quotes and injected instructions. Vanik lets a store negotiate automatically inside its own rules.
@@ -57,6 +59,4 @@ No language model runs in the seller: no token fees. Decisions take under 0.1 ms
 
 ## Architecture
 
-<!-- SPACE FOR ARCHITECTURE: insert the diagram here. -->
-
-&nbsp;
+![Vanik end-to-end architecture](vanik_architecture.png)

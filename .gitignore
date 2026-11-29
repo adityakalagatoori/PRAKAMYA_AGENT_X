@@ -21,6 +21,8 @@ docs/*
 !docs/architecture.md
 !docs/ARCHITECTURE_DETAILED.md
 !docs/EVALUATION_NOTES.md
+!docs/vanik_architecture.png
+!docs/PRAKAMYA_AGENTX_ABSTRACT.pdf
 benchmarks/
 
 # Old outputs and local logs
