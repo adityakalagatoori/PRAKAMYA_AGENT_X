@@ -69,6 +69,6 @@ floor to list), without waiting for the next-round ask. The floor is never lower
 - If no line of the basket is sellable (unknown SKUs or zero stock), the seller walks away at once.
 - The final-turn walk-away covers only bids below 90% of floor. Bids between 90% and 100% of floor that
   the buyer will not raise are not walked away from and can deadlock.
-- A line dropped for stock is not mentioned to the buyer in the offer text.
+- An out-of-stock line is named in the offer text; an unknown product is dropped without a mention.
 - Malformed buyer messages (non-numeric round, quantity or price, unhashable SKU, non-list items) are handled
   by type checks and tested by 3,000 fuzzed messages. Any other buyer input is treated as no information.
